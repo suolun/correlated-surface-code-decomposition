@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, proof verifier suite, or dataset, please cite our article."
+title: "Error decomposition shapes effective-distance loss in correlated surface-code decoding"
+type: software
+license: MIT
+authors:
+  - family-names: Lin
+    given-names: Xingyuan
+    affiliation: "Macau University of Science and Technology"
+  - family-names: Zhao
+    given-names: Qinglin
+    affiliation: "Macau University of Science and Technology"
+    email: qlzhao@must.edu.mo
+  - family-names: Feng
+    given-names: Li
+    affiliation: "Macau University of Science and Technology"
+  - family-names: Lin
+    given-names: Bing
+    affiliation: "Fujian Normal University"

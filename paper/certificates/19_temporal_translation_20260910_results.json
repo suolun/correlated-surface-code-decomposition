@@ -1,0 +1,230 @@
+{
+  "status": "COMPLETED",
+  "metadata": {
+    "utc": "2026-09-10T05:33:35.152501+00:00",
+    "python": "3.11.15",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "git_commit": null,
+    "source_sha256": "e0b1c5b47c0ea6e02b33b7b5b314193c795b7aadb3caabb3ff1ee1d1e9b20775",
+    "config_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "config": null,
+    "execution_location_label": "unlabelled; inspect environment metadata",
+    "thread_env": {
+      "OMP_NUM_THREADS": "20",
+      "OPENBLAS_NUM_THREADS": "20",
+      "MKL_NUM_THREADS": "20"
+    }
+  },
+  "frozen_inputs": {
+    "reports/TEMPORAL_TRANSLATION_CARD.md": "8fa0a7f64f95ab1e062830d6bf89a84160516bc0adf27008fd3ca421a1752073",
+    "reports/DIAGONAL_CHAIN_THEORY.md": "8ca6580e3eb9a33f243d71ab251a27dc07bb353446341f2aba99ef1cc44d6f12",
+    "runs/temporal_translation_checkpoint_20260910/analyze.py": "4aa2635cc36d57b6d53da3b6364713a4e6f0e6600a2029002a0e78a70427d84b",
+    "runs/local_catalog_20260909/catalog.json": "410e3cf406a476dd4c4bcd15b634fed8be716900b32e313146260e3c831d39e6",
+    "runs/local_catalog_checkpoint_20260909/catalog.py": "e71b41cb2927b2cf83f8f269fdaae7f14dc7e1d6eac8a62d4e2dd9eb1d699c81",
+    "runs/graph_counts_checkpoint_20260909/local_counts.py": "7b5b0ffc7e7129d66b1823e6ea5b7a49054e93c96e6bce57381f9d895404742b",
+    "src/topic_a/circuit_faults.py": "91ad4bf586a26611fcb8dd356b728a84693c819d74e72af36cc534f6e6b38d46",
+    "src/topic_a/correlation_rules.py": "1032e7e7ee2b500e7df4d3f3a2cd61c89ce98b6212a65a6138b9b1a14ecd6954",
+    "src/topic_a/boundary_tjoin.py": "7c0a5ef0f2db40d3db0858f1957bc1612fe14f6a146057f7af6dc367fd2b0e06",
+    "runs/reweighting_tightness_20260910/d7/circuit.stim": "ca65ce8716ebc9440d6393d0c324a3fbfec9d80ee0b5dce047af3d746e0ba72a",
+    "runs/reweighting_tightness_20260910/d7/decoder.dem": "41de4b0e86e8e6c77648b122e8cce214c1013139abd04aeee85f8996880574d1",
+    "runs/reweighting_tightness_20260910/d7/case.json": "f37ba9e1806aa9a1227d7ff7433d33a6abf060b959fe6e7a4d0b6885175419f2",
+    "runs/reweighting_tightness_20260910/d7/certificate.json": "0fb11cb182cae3276afc95f87bb490a8b5b2ac1fac4407cd43b53a3856e50f1f",
+    "runs/reweighting_tightness_20260910/d13/circuit.stim": "eab4ab9a9d209566bd3a7f87ca70a3517bb8c6d2b8589b6f68d074be2965095f",
+    "runs/reweighting_tightness_20260910/d13/decoder.dem": "b4a214a943f4b79c8348726f9f06d5cd83fb00f43366a3cf5e0afe479d432973",
+    "runs/reweighting_tightness_20260910/d13/case.json": "045f2bf38f2fa01c368a884d97aedb986c11ff605cd27ec4377842210c026086",
+    "runs/reweighting_tightness_20260910/d13/certificate.json": "8c15d4022860670b9d6fb8fa3a98bacd1e6997bc6da810b6cb10b39af48c4181",
+    "runs/temporal_translation_checkpoint_20260910/analyze_v2.py": "71d39e3ea5576df2c471139b2ae4c6a1900b3ea99257eb8d4e4847e7ad49d109"
+  },
+  "records": [
+    {
+      "distance": 7,
+      "offset": 0,
+      "round": 6,
+      "temporal_type": "last",
+      "fault_count": 2,
+      "truth": 0,
+      "first_induced_unique": true,
+      "native_first_matches": true,
+      "native_second_prediction": 1,
+      "first_graph_edge_count": 4,
+      "raw_terminals": 8,
+      "zero_Z_count": 18,
+      "zero_Z_logical_one_edges": 0,
+      "true_Z_edges_zero": 0,
+      "second_Z_orders": [
+        2,
+        1
+      ],
+      "discounted_logical_distance": 3,
+      "total_seconds": 0.06355049999547191
+    },
+    {
+      "distance": 7,
+      "offset": 1,
+      "round": 5,
+      "temporal_type": "penultimate",
+      "fault_count": 2,
+      "truth": 0,
+      "first_induced_unique": true,
+      "native_first_matches": true,
+      "native_second_prediction": 0,
+      "first_graph_edge_count": 4,
+      "raw_terminals": 8,
+      "zero_Z_count": 26,
+      "zero_Z_logical_one_edges": 0,
+      "true_Z_edges_zero": 2,
+      "second_Z_orders": [
+        0,
+        1
+      ],
+      "discounted_logical_distance": 1,
+      "total_seconds": 0.05301240000699181
+    },
+    {
+      "distance": 7,
+      "offset": 2,
+      "round": 4,
+      "temporal_type": "bulk",
+      "fault_count": 2,
+      "truth": 0,
+      "first_induced_unique": true,
+      "native_first_matches": true,
+      "native_second_prediction": 0,
+      "first_graph_edge_count": 4,
+      "raw_terminals": 8,
+      "zero_Z_count": 26,
+      "zero_Z_logical_one_edges": 0,
+      "true_Z_edges_zero": 2,
+      "second_Z_orders": [
+        0,
+        1
+      ],
+      "discounted_logical_distance": 1,
+      "total_seconds": 0.05326409998815507
+    },
+    {
+      "distance": 7,
+      "offset": 3,
+      "round": 3,
+      "temporal_type": "bulk",
+      "fault_count": 2,
+      "truth": 0,
+      "first_induced_unique": true,
+      "native_first_matches": true,
+      "native_second_prediction": 0,
+      "first_graph_edge_count": 4,
+      "raw_terminals": 8,
+      "zero_Z_count": 26,
+      "zero_Z_logical_one_edges": 0,
+      "true_Z_edges_zero": 2,
+      "second_Z_orders": [
+        0,
+        1
+      ],
+      "discounted_logical_distance": 1,
+      "total_seconds": 0.05358519998844713
+    },
+    {
+      "distance": 13,
+      "offset": 0,
+      "round": 12,
+      "temporal_type": "last",
+      "fault_count": 4,
+      "truth": 0,
+      "first_induced_unique": true,
+      "native_first_matches": true,
+      "native_second_prediction": 1,
+      "first_graph_edge_count": 8,
+      "raw_terminals": 16,
+      "zero_Z_count": 36,
+      "zero_Z_logical_one_edges": 0,
+      "true_Z_edges_zero": 0,
+      "second_Z_orders": [
+        4,
+        1
+      ],
+      "discounted_logical_distance": 5,
+      "total_seconds": 0.3653327999927569
+    },
+    {
+      "distance": 13,
+      "offset": 1,
+      "round": 11,
+      "temporal_type": "penultimate",
+      "fault_count": 4,
+      "truth": 0,
+      "first_induced_unique": true,
+      "native_first_matches": true,
+      "native_second_prediction": 0,
+      "first_graph_edge_count": 8,
+      "raw_terminals": 16,
+      "zero_Z_count": 52,
+      "zero_Z_logical_one_edges": 0,
+      "true_Z_edges_zero": 4,
+      "second_Z_orders": [
+        0,
+        1
+      ],
+      "discounted_logical_distance": 1,
+      "total_seconds": 0.35734829999273643
+    },
+    {
+      "distance": 13,
+      "offset": 2,
+      "round": 10,
+      "temporal_type": "bulk",
+      "fault_count": 4,
+      "truth": 0,
+      "first_induced_unique": true,
+      "native_first_matches": true,
+      "native_second_prediction": 0,
+      "first_graph_edge_count": 8,
+      "raw_terminals": 16,
+      "zero_Z_count": 52,
+      "zero_Z_logical_one_edges": 0,
+      "true_Z_edges_zero": 4,
+      "second_Z_orders": [
+        0,
+        1
+      ],
+      "discounted_logical_distance": 1,
+      "total_seconds": 0.523342499989667
+    },
+    {
+      "distance": 13,
+      "offset": 3,
+      "round": 9,
+      "temporal_type": "bulk",
+      "fault_count": 4,
+      "truth": 0,
+      "first_induced_unique": true,
+      "native_first_matches": true,
+      "native_second_prediction": 0,
+      "first_graph_edge_count": 8,
+      "raw_terminals": 16,
+      "zero_Z_count": 52,
+      "zero_Z_logical_one_edges": 0,
+      "true_Z_edges_zero": 4,
+      "second_Z_orders": [
+        0,
+        1
+      ],
+      "discounted_logical_distance": 1,
+      "total_seconds": 0.9429415999911726
+    }
+  ],
+  "artifacts": {
+    "d13_offset0.json": "494324d45af513c33350379dd7e95298991902caa070f498c45a801f53641ab3",
+    "d13_offset1.json": "2e97e7463064ecaff61b02daf2c8e9946c778f1ae7bf410d83bb6c8283c71d28",
+    "d13_offset2.json": "b13f69eacd178a439fc9f6fdb991363f88cea4d2101e0a32dcbdaf7358ee953e",
+    "d13_offset3.json": "39c9dc469df05eee7ee219cad28e8e893f67afcc6ba3b8114d45a8a5f0b716c6",
+    "d7_offset0.json": "3e34610b217f7977bc43df8835763b241d78789ad30398b5f3abac4f233e6ff0",
+    "d7_offset1.json": "b7ecc0ec54fc3ed2d0dd118f861e965e66189db9c224129ec3ecbc7aee869eef",
+    "d7_offset2.json": "c11eb134a8e6ed0a54716bb2dc991c1b3e8b3922e2e90bd4243ed7d407bde5cb",
+    "d7_offset3.json": "e7b8b6e70f693118d995e11ebc60df44954e99cb1dd2d40942d6deb4e851990a"
+  },
+  "total_seconds": 3.718180299998494,
+  "scope": "Eight fixed time translations on unchanged d7/d13 circuits. Primary-order comparisons require certified first uniqueness; no all-time or native interval extrapolation."
+}

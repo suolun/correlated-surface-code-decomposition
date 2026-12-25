@@ -1,0 +1,32 @@
+{
+  "checked_utc": "2026-11-07T04:03:58.220143+00:00",
+  "commit": "f84415af0cc3596aab96f0e4e8a37052db2729c0",
+  "files": [
+    {
+      "path": "circuit.stim",
+      "sha256": "e0b010bc4d0ce22241274e3474bbab7b29251d2edf5b44f7aab64d8b4f09c845",
+      "upstream_path": "circuits/si1000_circuits/QMEM_rotated_patch-True_d_X-5_d_Z-5_rounds-5_basis-Z_SI1000_p-0.001000.stim",
+      "url": "https://raw.githubusercontent.com/cesar-hernando/regularized-correlated-matching/f84415af0cc3596aab96f0e4e8a37052db2729c0/circuits/si1000_circuits/QMEM_rotated_patch-True_d_X-5_d_Z-5_rounds-5_basis-Z_SI1000_p-0.001000.stim"
+    },
+    {
+      "path": "decompose_errors.py",
+      "sha256": "05bec53682ca8b8a2da1281a8372181eb459d98898581c7237a5428e9e9a210a",
+      "upstream_path": "src/RegularizedCM/decompose_errors.py",
+      "url": "https://raw.githubusercontent.com/cesar-hernando/regularized-correlated-matching/f84415af0cc3596aab96f0e4e8a37052db2729c0/src/RegularizedCM/decompose_errors.py"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "3010b1f92b8c455142a842a68bbddc64b828f961a26ce6384babb0b68dc60b0c",
+      "upstream_path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/cesar-hernando/regularized-correlated-matching/f84415af0cc3596aab96f0e4e8a37052db2729c0/LICENSE"
+    },
+    {
+      "path": "NOTICE",
+      "sha256": "e8379bb6ebb6eaf0f61449a2a74dbda0061034599487f66da771ace0e4f6b98c",
+      "upstream_path": "NOTICE",
+      "url": "https://raw.githubusercontent.com/cesar-hernando/regularized-correlated-matching/f84415af0cc3596aab96f0e4e8a37052db2729c0/NOTICE"
+    }
+  ],
+  "repository": "https://github.com/cesar-hernando/regularized-correlated-matching",
+  "source_read_scope": "Unmodified d5 SI1000 circuit; detector-assignment decomposition code; license/notice; arXiv v1 main Setup and Appendix D.1, not full-paper reproduction."
+}

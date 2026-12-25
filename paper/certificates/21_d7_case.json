@@ -1,0 +1,815 @@
+{
+  "distance": 7,
+  "physical_fault_count": 2,
+  "faults": [
+    {
+      "j": 0,
+      "group": 2405,
+      "option": 11,
+      "pauli": "YZ",
+      "targets": [
+        20,
+        34
+      ],
+      "target_coords": [
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "instruction": 512,
+      "anchor": [
+        4,
+        4
+      ],
+      "round": 6
+    },
+    {
+      "j": 1,
+      "group": 2404,
+      "option": 11,
+      "pauli": "YZ",
+      "targets": [
+        63,
+        77
+      ],
+      "target_coords": [
+        [
+          3,
+          9
+        ],
+        [
+          2,
+          10
+        ]
+      ],
+      "instruction": 512,
+      "anchor": [
+        2,
+        10
+      ],
+      "round": 6
+    }
+  ],
+  "syndrome_coordinates": [
+    [
+      2,
+      10,
+      7
+    ],
+    [
+      2,
+      12,
+      6
+    ],
+    [
+      4,
+      4,
+      7
+    ],
+    [
+      4,
+      6,
+      6
+    ],
+    [
+      4,
+      8,
+      6
+    ],
+    [
+      4,
+      10,
+      6
+    ],
+    [
+      6,
+      2,
+      6
+    ],
+    [
+      6,
+      4,
+      6
+    ]
+  ],
+  "expected_first_edges": [
+    {
+      "detectors": [
+        [
+          4,
+          4,
+          7
+        ],
+        [
+          6,
+          2,
+          6
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          4,
+          6,
+          6
+        ],
+        [
+          6,
+          4,
+          6
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          2,
+          10,
+          7
+        ],
+        [
+          4,
+          8,
+          6
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          2,
+          12,
+          6
+        ],
+        [
+          4,
+          10,
+          6
+        ]
+      ],
+      "logical": 0
+    }
+  ],
+  "first_graph_edge_count": 4,
+  "first_induced_degree_one_unique": true,
+  "native_first_matches_template": true,
+  "native_second_prediction": 1,
+  "truth": 0,
+  "second_Z_positive_orders": [
+    2,
+    1
+  ],
+  "discounted_logical_distance": 3,
+  "zero_Z_rank": 10,
+  "zero_Z_edges": [
+    {
+      "detectors": [
+        [
+          0,
+          12,
+          6
+        ],
+        [
+          2,
+          10,
+          6
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          0,
+          12,
+          6
+        ],
+        [
+          4,
+          12,
+          5
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          2,
+          6,
+          6
+        ],
+        [
+          4,
+          4,
+          6
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          2,
+          6,
+          6
+        ],
+        [
+          6,
+          6,
+          5
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          2,
+          10,
+          6
+        ],
+        [
+          2,
+          10,
+          7
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          2,
+          10,
+          6
+        ],
+        [
+          4,
+          12,
+          5
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          2,
+          10,
+          6
+        ],
+        [
+          4,
+          12,
+          6
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          2,
+          10,
+          7
+        ],
+        [
+          4,
+          12,
+          6
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          4,
+          4,
+          6
+        ],
+        [
+          4,
+          4,
+          7
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          4,
+          4,
+          6
+        ],
+        [
+          6,
+          6,
+          5
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          4,
+          4,
+          6
+        ],
+        [
+          6,
+          6,
+          6
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          4,
+          4,
+          7
+        ],
+        [
+          6,
+          6,
+          6
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          4,
+          8,
+          6
+        ],
+        [
+          6,
+          6,
+          5
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          4,
+          8,
+          6
+        ],
+        [
+          6,
+          6,
+          6
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          4,
+          12,
+          5
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          4,
+          12,
+          5
+        ],
+        [
+          4,
+          12,
+          6
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          4,
+          12,
+          6
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          6,
+          6,
+          5
+        ],
+        [
+          6,
+          6,
+          6
+        ]
+      ],
+      "logical": 0
+    }
+  ],
+  "stars": [
+    {
+      "cause": {
+        "detectors": [
+          [
+            4,
+            4,
+            7
+          ],
+          [
+            6,
+            2,
+            6
+          ]
+        ],
+        "logical": 0
+      },
+      "effects": [
+        {
+          "detectors": [
+            [
+              4,
+              6,
+              6
+            ]
+          ],
+          "logical": 0
+        },
+        {
+          "detectors": [
+            [
+              6,
+              4,
+              6
+            ]
+          ],
+          "logical": 0
+        }
+      ]
+    },
+    {
+      "cause": {
+        "detectors": [
+          [
+            4,
+            6,
+            6
+          ],
+          [
+            6,
+            4,
+            6
+          ]
+        ],
+        "logical": 0
+      },
+      "effects": [
+        {
+          "detectors": [
+            [
+              2,
+              6,
+              6
+            ],
+            [
+              4,
+              4,
+              6
+            ]
+          ],
+          "logical": 0
+        },
+        {
+          "detectors": [
+            [
+              2,
+              6,
+              6
+            ],
+            [
+              6,
+              6,
+              5
+            ]
+          ],
+          "logical": 0
+        },
+        {
+          "detectors": [
+            [
+              4,
+              4,
+              6
+            ],
+            [
+              4,
+              4,
+              7
+            ]
+          ],
+          "logical": 0
+        },
+        {
+          "detectors": [
+            [
+              4,
+              4,
+              6
+            ],
+            [
+              6,
+              6,
+              5
+            ]
+          ],
+          "logical": 0
+        },
+        {
+          "detectors": [
+            [
+              4,
+              4,
+              6
+            ],
+            [
+              6,
+              6,
+              6
+            ]
+          ],
+          "logical": 0
+        },
+        {
+          "detectors": [
+            [
+              4,
+              4,
+              7
+            ],
+            [
+              6,
+              6,
+              6
+            ]
+          ],
+          "logical": 0
+        },
+        {
+          "detectors": [
+            [
+              4,
+              8,
+              6
+            ],
+            [
+              6,
+              6,
+              5
+            ]
+          ],
+          "logical": 0
+        },
+        {
+          "detectors": [
+            [
+              4,
+              8,
+              6
+            ],
+            [
+              6,
+              6,
+              6
+            ]
+          ],
+          "logical": 0
+        },
+        {
+          "detectors": [
+            [
+              6,
+              6,
+              5
+            ],
+            [
+              6,
+              6,
+              6
+            ]
+          ],
+          "logical": 0
+        }
+      ]
+    },
+    {
+      "cause": {
+        "detectors": [
+          [
+            2,
+            10,
+            7
+          ],
+          [
+            4,
+            8,
+            6
+          ]
+        ],
+        "logical": 0
+      },
+      "effects": [
+        {
+          "detectors": [
+            [
+              2,
+              12,
+              6
+            ]
+          ],
+          "logical": 0
+        },
+        {
+          "detectors": [
+            [
+              4,
+              10,
+              6
+            ]
+          ],
+          "logical": 0
+        }
+      ]
+    },
+    {
+      "cause": {
+        "detectors": [
+          [
+            2,
+            12,
+            6
+          ],
+          [
+            4,
+            10,
+            6
+          ]
+        ],
+        "logical": 0
+      },
+      "effects": [
+        {
+          "detectors": [
+            [
+              0,
+              12,
+              6
+            ],
+            [
+              2,
+              10,
+              6
+            ]
+          ],
+          "logical": 0
+        },
+        {
+          "detectors": [
+            [
+              0,
+              12,
+              6
+            ],
+            [
+              4,
+              12,
+              5
+            ]
+          ],
+          "logical": 0
+        },
+        {
+          "detectors": [
+            [
+              2,
+              10,
+              6
+            ],
+            [
+              2,
+              10,
+              7
+            ]
+          ],
+          "logical": 0
+        },
+        {
+          "detectors": [
+            [
+              2,
+              10,
+              6
+            ],
+            [
+              4,
+              12,
+              5
+            ]
+          ],
+          "logical": 0
+        },
+        {
+          "detectors": [
+            [
+              2,
+              10,
+              6
+            ],
+            [
+              4,
+              12,
+              6
+            ]
+          ],
+          "logical": 0
+        },
+        {
+          "detectors": [
+            [
+              2,
+              10,
+              7
+            ],
+            [
+              4,
+              12,
+              6
+            ]
+          ],
+          "logical": 0
+        },
+        {
+          "detectors": [
+            [
+              4,
+              12,
+              5
+            ]
+          ],
+          "logical": 0
+        },
+        {
+          "detectors": [
+            [
+              4,
+              12,
+              5
+            ],
+            [
+              4,
+              12,
+              6
+            ]
+          ],
+          "logical": 0
+        },
+        {
+          "detectors": [
+            [
+              4,
+              12,
+              6
+            ]
+          ],
+          "logical": 0
+        }
+      ]
+    }
+  ],
+  "second_strict_order_failure": true,
+  "total_seconds": 0.5719303999940166
+}

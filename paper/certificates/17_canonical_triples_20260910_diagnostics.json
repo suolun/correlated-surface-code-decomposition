@@ -1,0 +1,6614 @@
+{
+  "status": "COMPLETED",
+  "metadata": {
+    "utc": "2026-09-10T07:20:57.177352+00:00",
+    "python": "3.11.15",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "git_commit": null,
+    "source_sha256": "e0b1c5b47c0ea6e02b33b7b5b314193c795b7aadb3caabb3ff1ee1d1e9b20775",
+    "config_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "config": null,
+    "execution_location_label": "unlabelled; inspect environment metadata",
+    "thread_env": {
+      "OMP_NUM_THREADS": "20",
+      "OPENBLAS_NUM_THREADS": "20",
+      "MKL_NUM_THREADS": "20"
+    }
+  },
+  "frozen_inputs": {
+    "reports/CANONICAL_TRIPLES_PROTOCOL.md": "6d7c787a8e6bf6445360885c0d0ca2adcf06fd3b7bf66ff72ba2bb49bee2553e",
+    "reports/CANONICAL_RELIABILITY_NEXT_GATE.md": "42ffe83fabba2923acd8396fdd73c493a703f54ff22945f49e9c55d11601b43c",
+    "runs/canonical_triples_checkpoint_20260910/prepare.py": "f6b0576396177a1b3079a621fd8bda044ceac261db2d8d54de6e572746d46af0",
+    "runs/canonical_triples_checkpoint_20260910/common.py": "afba949ac29874994ddcacfee9088ca7e87e7cc835bf2d624dc00b313829f735",
+    "runs/fault_order_20260909/d7_z_p0p00003/case.json": "5ff6d77653468760bf8441e8a0206f4344011d7c937eb8b1ae9ca4dce7e2d3c5",
+    "runs/fault_order_20260909/d7_z_p0p00003/circuit.stim": "ca65ce8716ebc9440d6393d0c324a3fbfec9d80ee0b5dce047af3d746e0ba72a",
+    "runs/fault_order_20260909/d7_z_p0p00003/decoder.dem": "41de4b0e86e8e6c77648b122e8cce214c1013139abd04aeee85f8996880574d1",
+    "runs/fault_order_20260909/d7_z_p0p00003/singles.npz": "2348fc3b5f20843c52f410526c7a1eec3b95813e9b2da29f78e5eed35df04e7c",
+    "runs/representation_stability_20260910/d7/normalized.dem": "5df23fef9ba7e0e57d4060791924bad37281a9d243df2c54ae3275b976167e5a",
+    "runs/representation_stability_20260910/layer_verification.json": "f13ef3547606f6b3b4cb3ca5fb0065b6d1563936b37b3ea59f810e4b89cbd1b0",
+    "runs/canonical_triples_checkpoint_20260910/run.py": "8e6f003e32d4d41fd73b89b2d11a97165c9a793c642f08534d94db458f6b6b84",
+    "runs/canonical_triples_20260910/pool.npz": "c444ea4b5fc8e1bc2fbb11c60b7c4aa64c932abfe16ad7dea140ce3e4c28300a",
+    "runs/canonical_triples_20260910/pool.json": "4c9c794541de2dd46024c984fa76164961882cb02e8612318bad9973a96379bd",
+    "reports/CANONICAL_TRIPLES_LIMIT_PROTOCOL.md": "bfdf93ef8865927ded321d63e4e60c15eb5e809e6515b28f8cbce329d08ccfb4",
+    "runs/canonical_triples_checkpoint_20260910/diagnose.py": "30e4ceef2e5fd3a66deb4e9561aae623693202c406f4c980fd971f6c27c16beb",
+    "src/topic_a/correlation_rules.py": "1032e7e7ee2b500e7df4d3f3a2cd61c89ce98b6212a65a6138b9b1a14ecd6954",
+    "src/topic_a/boundary_tjoin.py": "7c0a5ef0f2db40d3db0858f1957bc1612fe14f6a146057f7af6dc367fd2b0e06",
+    "runs/canonical_triples_20260910/results.json": "b65f546dac6bb4a474232ab0a6e2255be901caeb632a14b61aea6ef9ad2b5281",
+    "runs/canonical_triples_20260910/verification.json": "bdac111f901cd7118e09babca1020e96ce29075c6f7b1d2128afbfa44885f517",
+    "runs/canonical_triples_20260910/diagnostic_selection.json": "94d52df939dd23eade647bf1473b63f2692edef7e5dc2d7f9611fa302511670b"
+  },
+  "selected_cases": 32,
+  "literal_injection_samples": 128,
+  "native_strict_failures": 32,
+  "asymptotic_failures_proved": 28,
+  "first_asymptotically_unique": 28,
+  "records": [
+    {
+      "index": 0,
+      "selection": {
+        "classes": [
+          0,
+          108,
+          332
+        ],
+        "groups": [
+          2388,
+          2387,
+          2389
+        ],
+        "options": [
+          13,
+          13,
+          13
+        ],
+        "single_rows": [
+          18551,
+          18536,
+          18566
+        ],
+        "truth": 0,
+        "predictions": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "archive": "block000.npz",
+        "row": 31764
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2387,
+          "instruction": 512,
+          "targets": [
+            66,
+            65
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2389,
+          "instruction": 512,
+          "targets": [
+            23,
+            22
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          8,
+          2,
+          6
+        ],
+        [
+          8,
+          4,
+          6
+        ],
+        [
+          6,
+          8,
+          6
+        ],
+        [
+          6,
+          10,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          8,
+          7
+        ],
+        [
+          4,
+          12,
+          7
+        ],
+        [
+          6,
+          2,
+          7
+        ]
+      ],
+      "truth": 0,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1397,
+        1398,
+        1423,
+        1467,
+        1469,
+        1513
+      ],
+      "first_value": [
+        6,
+        "11390625/12263616512"
+      ],
+      "first_optimum": [
+        6,
+        "11390625/12263616512"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1397,
+          "cost": [
+            7,
+            "56953125/195647463424"
+          ]
+        },
+        {
+          "edge": 1398,
+          "cost": [
+            7,
+            "170859375/669900051968"
+          ]
+        },
+        {
+          "edge": 1423,
+          "cost": [
+            6,
+            "421875/35753984"
+          ]
+        },
+        {
+          "edge": 1467,
+          "cost": [
+            7,
+            "170859375/669900051968"
+          ]
+        },
+        {
+          "edge": 1469,
+          "cost": [
+            6,
+            "421875/35753984"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            7,
+            "170859375/661389524992"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": true,
+      "first_native_integer_cost": 84326101,
+      "second_native_integer_costs": [
+        20649270,
+        19557850
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          0,
+          "799765"
+        ],
+        [
+          0,
+          "10919775/28"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": true,
+      "true_Z_edges": [
+        1398,
+        1467,
+        1513
+      ],
+      "true_X_edges": [
+        1397,
+        1423,
+        1469
+      ],
+      "first_X_equals_physical_projection": true,
+      "true_Z_fully_discounted": true,
+      "zero_Z_logical_one_edges": 3,
+      "zero_Z_count": 32,
+      "seconds": 0.659663600003114
+    },
+    {
+      "index": 1,
+      "selection": {
+        "classes": [
+          0,
+          108,
+          336
+        ],
+        "groups": [
+          2388,
+          2387,
+          2408
+        ],
+        "options": [
+          13,
+          13,
+          10
+        ],
+        "single_rows": [
+          18551,
+          18536,
+          18848
+        ],
+        "truth": 1,
+        "predictions": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "archive": "block000.npz",
+        "row": 31768
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2387,
+          "instruction": 512,
+          "targets": [
+            66,
+            65
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2408,
+          "instruction": 512,
+          "targets": [
+            7,
+            21
+          ],
+          "option": 10,
+          "pauli": "YY"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          6,
+          2,
+          6
+        ],
+        [
+          8,
+          2,
+          6
+        ],
+        [
+          6,
+          4,
+          6
+        ],
+        [
+          6,
+          8,
+          6
+        ],
+        [
+          6,
+          10,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          8,
+          7
+        ],
+        [
+          4,
+          12,
+          7
+        ]
+      ],
+      "truth": 1,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1167,
+        1214,
+        1423,
+        1467,
+        1469,
+        1513
+      ],
+      "first_value": [
+        6,
+        "3796875/8484711424"
+      ],
+      "first_optimum": [
+        6,
+        "3796875/8484711424"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1167,
+          "cost": [
+            7,
+            "56953125/390296725504"
+          ]
+        },
+        {
+          "edge": 1214,
+          "cost": [
+            7,
+            "170859375/5107796277248"
+          ]
+        },
+        {
+          "edge": 1423,
+          "cost": [
+            6,
+            "140625/24736768"
+          ]
+        },
+        {
+          "edge": 1467,
+          "cost": [
+            7,
+            "56953125/463477361536"
+          ]
+        },
+        {
+          "edge": 1469,
+          "cost": [
+            6,
+            "140625/24736768"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            7,
+            "56953125/457589264384"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": true,
+      "first_native_integer_cost": 83216668,
+      "second_native_integer_costs": [
+        17849920,
+        19541724
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          0,
+          "506825/4"
+        ],
+        [
+          0,
+          "385769"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": true,
+      "true_Z_edges": [
+        1167,
+        1467,
+        1513
+      ],
+      "true_X_edges": [
+        1214,
+        1423,
+        1469
+      ],
+      "first_X_equals_physical_projection": true,
+      "true_Z_fully_discounted": true,
+      "zero_Z_logical_one_edges": 2,
+      "zero_Z_count": 37,
+      "seconds": 0.6624137000035262
+    },
+    {
+      "index": 2,
+      "selection": {
+        "classes": [
+          0,
+          112,
+          183
+        ],
+        "groups": [
+          2388,
+          2293,
+          2386
+        ],
+        "options": [
+          13,
+          2,
+          2
+        ],
+        "single_rows": [
+          18551,
+          17631,
+          18510
+        ],
+        "truth": 0,
+        "predictions": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "archive": "block000.npz",
+        "row": 32621
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2293,
+          "instruction": 504,
+          "targets": [
+            65
+          ],
+          "option": 2,
+          "pauli": "Y"
+        },
+        {
+          "group": 2386,
+          "instruction": 512,
+          "targets": [
+            36,
+            35
+          ],
+          "option": 2,
+          "pauli": "IY"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          4,
+          6,
+          6
+        ],
+        [
+          6,
+          6,
+          6
+        ],
+        [
+          4,
+          8,
+          6
+        ],
+        [
+          6,
+          8,
+          6
+        ],
+        [
+          4,
+          10,
+          6
+        ],
+        [
+          6,
+          10,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          4,
+          7
+        ],
+        [
+          4,
+          12,
+          7
+        ]
+      ],
+      "truth": 0,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1440,
+        1421,
+        1463,
+        1486,
+        1513
+      ],
+      "first_value": [
+        5,
+        "3125/22272"
+      ],
+      "first_optimum": [
+        5,
+        "3125/22272"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1440,
+          "cost": [
+            6,
+            "421875/249550336"
+          ]
+        },
+        {
+          "edge": 1421,
+          "cost": [
+            6,
+            "15625/405536"
+          ]
+        },
+        {
+          "edge": 1463,
+          "cost": [
+            6,
+            "140625/2732032"
+          ]
+        },
+        {
+          "edge": 1486,
+          "cost": [
+            6,
+            "421875/249550336"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            6,
+            "15625/400384"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": true,
+      "first_native_integer_cost": 76127206,
+      "second_native_integer_costs": [
+        45036836,
+        42831968
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          3,
+          "375/1856"
+        ],
+        [
+          3,
+          "135/2852"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": true,
+      "true_Z_edges": [
+        1421,
+        1463,
+        1513
+      ],
+      "true_X_edges": [
+        1320,
+        1393,
+        1469
+      ],
+      "first_X_equals_physical_projection": false,
+      "true_Z_fully_discounted": false,
+      "zero_Z_logical_one_edges": 0,
+      "zero_Z_count": 2,
+      "seconds": 0.6421291000006022
+    },
+    {
+      "index": 3,
+      "selection": {
+        "classes": [
+          0,
+          112,
+          266
+        ],
+        "groups": [
+          2388,
+          2293,
+          2386
+        ],
+        "options": [
+          13,
+          2,
+          6
+        ],
+        "single_rows": [
+          18551,
+          17631,
+          18514
+        ],
+        "truth": 0,
+        "predictions": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "archive": "block000.npz",
+        "row": 32704
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2293,
+          "instruction": 504,
+          "targets": [
+            65
+          ],
+          "option": 2,
+          "pauli": "Y"
+        },
+        {
+          "group": 2386,
+          "instruction": 512,
+          "targets": [
+            36,
+            35
+          ],
+          "option": 6,
+          "pauli": "XY"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          8,
+          4,
+          6
+        ],
+        [
+          4,
+          6,
+          6
+        ],
+        [
+          6,
+          6,
+          6
+        ],
+        [
+          4,
+          8,
+          6
+        ],
+        [
+          6,
+          8,
+          6
+        ],
+        [
+          4,
+          10,
+          6
+        ],
+        [
+          6,
+          10,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          12,
+          7
+        ]
+      ],
+      "truth": 0,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1248,
+        1440,
+        1463,
+        1486,
+        1513
+      ],
+      "first_value": [
+        5,
+        "3125/58464"
+      ],
+      "first_optimum": [
+        5,
+        "3125/58464"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1248,
+          "cost": [
+            6,
+            "15625/426496"
+          ]
+        },
+        {
+          "edge": 1440,
+          "cost": [
+            6,
+            "140625/218356544"
+          ]
+        },
+        {
+          "edge": 1463,
+          "cost": [
+            6,
+            "46875/2390528"
+          ]
+        },
+        {
+          "edge": 1486,
+          "cost": [
+            6,
+            "140625/218356544"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            6,
+            "15625/1051008"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": true,
+      "first_native_integer_cost": 74660980,
+      "second_native_integer_costs": [
+        43570610,
+        41903456
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          3,
+          "125/1624"
+        ],
+        [
+          3,
+          "1125/43792"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": true,
+      "true_Z_edges": [
+        1248,
+        1463,
+        1513
+      ],
+      "true_X_edges": [
+        1320,
+        1393,
+        1469
+      ],
+      "first_X_equals_physical_projection": false,
+      "true_Z_fully_discounted": false,
+      "zero_Z_logical_one_edges": 0,
+      "zero_Z_count": 2,
+      "seconds": 1.004191100000753
+    },
+    {
+      "index": 4,
+      "selection": {
+        "classes": [
+          0,
+          112,
+          312
+        ],
+        "groups": [
+          2388,
+          2293,
+          2405
+        ],
+        "options": [
+          13,
+          2,
+          7
+        ],
+        "single_rows": [
+          18551,
+          17631,
+          18800
+        ],
+        "truth": 0,
+        "predictions": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "archive": "block000.npz",
+        "row": 32750
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2293,
+          "instruction": 504,
+          "targets": [
+            65
+          ],
+          "option": 2,
+          "pauli": "Y"
+        },
+        {
+          "group": 2405,
+          "instruction": 512,
+          "targets": [
+            20,
+            34
+          ],
+          "option": 7,
+          "pauli": "XZ"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          6,
+          2,
+          6
+        ],
+        [
+          4,
+          6,
+          6
+        ],
+        [
+          4,
+          8,
+          6
+        ],
+        [
+          6,
+          8,
+          6
+        ],
+        [
+          4,
+          10,
+          6
+        ],
+        [
+          6,
+          10,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          4,
+          7
+        ],
+        [
+          4,
+          12,
+          7
+        ]
+      ],
+      "truth": 0,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1395,
+        1440,
+        1463,
+        1486,
+        1513
+      ],
+      "first_value": [
+        5,
+        "3125/11136"
+      ],
+      "first_optimum": [
+        5,
+        "3125/11136"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1395,
+          "cost": [
+            6,
+            "15625/896448"
+          ]
+        },
+        {
+          "edge": 1440,
+          "cost": [
+            6,
+            "421875/124775168"
+          ]
+        },
+        {
+          "edge": 1463,
+          "cost": [
+            6,
+            "46875/487424"
+          ]
+        },
+        {
+          "edge": 1486,
+          "cost": [
+            6,
+            "421875/124775168"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            6,
+            "15625/200192"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": true,
+      "first_native_integer_cost": 77180287,
+      "second_native_integer_costs": [
+        46089917,
+        43369682
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          3,
+          "375/928"
+        ],
+        [
+          3,
+          "3375/50048"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": true,
+      "true_Z_edges": [
+        1395,
+        1463,
+        1513
+      ],
+      "true_X_edges": [
+        1320,
+        1393,
+        1469
+      ],
+      "first_X_equals_physical_projection": false,
+      "true_Z_fully_discounted": false,
+      "zero_Z_logical_one_edges": 0,
+      "zero_Z_count": 2,
+      "seconds": 1.120723599990015
+    },
+    {
+      "index": 5,
+      "selection": {
+        "classes": [
+          0,
+          112,
+          314
+        ],
+        "groups": [
+          2388,
+          2293,
+          2405
+        ],
+        "options": [
+          13,
+          2,
+          6
+        ],
+        "single_rows": [
+          18551,
+          17631,
+          18799
+        ],
+        "truth": 0,
+        "predictions": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "archive": "block000.npz",
+        "row": 32752
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2293,
+          "instruction": 504,
+          "targets": [
+            65
+          ],
+          "option": 2,
+          "pauli": "Y"
+        },
+        {
+          "group": 2405,
+          "instruction": 512,
+          "targets": [
+            20,
+            34
+          ],
+          "option": 6,
+          "pauli": "XY"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          6,
+          2,
+          6
+        ],
+        [
+          4,
+          4,
+          6
+        ],
+        [
+          4,
+          6,
+          6
+        ],
+        [
+          4,
+          8,
+          6
+        ],
+        [
+          6,
+          8,
+          6
+        ],
+        [
+          4,
+          10,
+          6
+        ],
+        [
+          6,
+          10,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          12,
+          7
+        ]
+      ],
+      "truth": 0,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1208,
+        1440,
+        1463,
+        1486,
+        1513
+      ],
+      "first_value": [
+        5,
+        "3125/58464"
+      ],
+      "first_optimum": [
+        5,
+        "3125/58464"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1208,
+          "cost": [
+            6,
+            "15625/182784"
+          ]
+        },
+        {
+          "edge": 1440,
+          "cost": [
+            6,
+            "140625/218356544"
+          ]
+        },
+        {
+          "edge": 1463,
+          "cost": [
+            6,
+            "46875/2390528"
+          ]
+        },
+        {
+          "edge": 1486,
+          "cost": [
+            6,
+            "140625/218356544"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            6,
+            "15625/1051008"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": true,
+      "first_native_integer_cost": 74660980,
+      "second_native_integer_costs": [
+        43570610,
+        43190733
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          3,
+          "125/1624"
+        ],
+        [
+          3,
+          "375/6256"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": true,
+      "true_Z_edges": [
+        1208,
+        1463,
+        1513
+      ],
+      "true_X_edges": [
+        1320,
+        1393,
+        1469
+      ],
+      "first_X_equals_physical_projection": false,
+      "true_Z_fully_discounted": false,
+      "zero_Z_logical_one_edges": 0,
+      "zero_Z_count": 2,
+      "seconds": 1.0948309999948833
+    },
+    {
+      "index": 6,
+      "selection": {
+        "classes": [
+          0,
+          112,
+          344
+        ],
+        "groups": [
+          2388,
+          2293,
+          2411
+        ],
+        "options": [
+          13,
+          2,
+          6
+        ],
+        "single_rows": [
+          18551,
+          17631,
+          18889
+        ],
+        "truth": 0,
+        "predictions": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "archive": "block000.npz",
+        "row": 32782
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2293,
+          "instruction": 504,
+          "targets": [
+            65
+          ],
+          "option": 2,
+          "pauli": "Y"
+        },
+        {
+          "group": 2411,
+          "instruction": 512,
+          "targets": [
+            24,
+            38
+          ],
+          "option": 6,
+          "pauli": "XY"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          10,
+          2,
+          6
+        ],
+        [
+          8,
+          4,
+          6
+        ],
+        [
+          8,
+          6,
+          6
+        ],
+        [
+          4,
+          8,
+          6
+        ],
+        [
+          6,
+          8,
+          6
+        ],
+        [
+          4,
+          10,
+          6
+        ],
+        [
+          6,
+          10,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          12,
+          7
+        ]
+      ],
+      "truth": 0,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1220,
+        1290,
+        1463,
+        1486,
+        1513
+      ],
+      "first_value": [
+        5,
+        "3125/136416"
+      ],
+      "first_optimum": [
+        5,
+        "3125/136416"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1220,
+          "cost": [
+            6,
+            "46875/2985472"
+          ]
+        },
+        {
+          "edge": 1290,
+          "cost": [
+            6,
+            "140625/218356544"
+          ]
+        },
+        {
+          "edge": 1463,
+          "cost": [
+            6,
+            "140625/16733696"
+          ]
+        },
+        {
+          "edge": 1486,
+          "cost": [
+            6,
+            "140625/218356544"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            6,
+            "15625/2452352"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": true,
+      "first_native_integer_cost": 73373703,
+      "second_native_integer_costs": [
+        39309049,
+        38929172
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          2,
+          "126075/812"
+        ],
+        [
+          2,
+          "378225/3128"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": true,
+      "true_Z_edges": [
+        1220,
+        1463,
+        1513
+      ],
+      "true_X_edges": [
+        1320,
+        1403,
+        1469
+      ],
+      "first_X_equals_physical_projection": false,
+      "true_Z_fully_discounted": false,
+      "zero_Z_logical_one_edges": 0,
+      "zero_Z_count": 14,
+      "seconds": 1.0914518000063254
+    },
+    {
+      "index": 7,
+      "selection": {
+        "classes": [
+          0,
+          113,
+          354
+        ],
+        "groups": [
+          2388,
+          2410,
+          2411
+        ],
+        "options": [
+          13,
+          7,
+          10
+        ],
+        "single_rows": [
+          18551,
+          18875,
+          18893
+        ],
+        "truth": 0,
+        "predictions": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "archive": "block000.npz",
+        "row": 33039
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2410,
+          "instruction": 512,
+          "targets": [
+            67,
+            81
+          ],
+          "option": 7,
+          "pauli": "XZ"
+        },
+        {
+          "group": 2411,
+          "instruction": 512,
+          "targets": [
+            24,
+            38
+          ],
+          "option": 10,
+          "pauli": "YY"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          10,
+          2,
+          6
+        ],
+        [
+          8,
+          4,
+          6
+        ],
+        [
+          10,
+          4,
+          6
+        ],
+        [
+          8,
+          6,
+          6
+        ],
+        [
+          8,
+          8,
+          6
+        ],
+        [
+          4,
+          12,
+          7
+        ],
+        [
+          6,
+          10,
+          7
+        ]
+      ],
+      "truth": 0,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1220,
+        1254,
+        1472,
+        1513
+      ],
+      "first_value": [
+        4,
+        "5625/90944"
+      ],
+      "first_optimum": [
+        4,
+        "5625/90944"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1220,
+          "cost": [
+            5,
+            "9375/826336"
+          ]
+        },
+        {
+          "edge": 1254,
+          "cost": [
+            5,
+            "253125/62387584"
+          ]
+        },
+        {
+          "edge": 1472,
+          "cost": [
+            5,
+            "28125/7320992"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            5,
+            "9375/826336"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": true,
+      "first_native_integer_cost": 59060548,
+      "second_native_integer_costs": [
+        36186544,
+        35860791
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          2,
+          "9225/464"
+        ],
+        [
+          2,
+          "33825/2108"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": true,
+      "true_Z_edges": [
+        1220,
+        1472,
+        1513
+      ],
+      "true_X_edges": [
+        1254
+      ],
+      "first_X_equals_physical_projection": true,
+      "true_Z_fully_discounted": false,
+      "zero_Z_logical_one_edges": 0,
+      "zero_Z_count": 13,
+      "seconds": 0.7904446999891661
+    },
+    {
+      "index": 8,
+      "selection": {
+        "classes": [
+          0,
+          125,
+          344
+        ],
+        "groups": [
+          2388,
+          2345,
+          2411
+        ],
+        "options": [
+          13,
+          8,
+          6
+        ],
+        "single_rows": [
+          18551,
+          17901,
+          18889
+        ],
+        "truth": 0,
+        "predictions": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "archive": "block000.npz",
+        "row": 35942
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2345,
+          "instruction": 509,
+          "targets": [
+            66,
+            67
+          ],
+          "option": 8,
+          "pauli": "YI"
+        },
+        {
+          "group": 2411,
+          "instruction": 512,
+          "targets": [
+            24,
+            38
+          ],
+          "option": 6,
+          "pauli": "XY"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          10,
+          2,
+          6
+        ],
+        [
+          8,
+          4,
+          6
+        ],
+        [
+          8,
+          6,
+          6
+        ],
+        [
+          6,
+          8,
+          6
+        ],
+        [
+          8,
+          8,
+          6
+        ],
+        [
+          6,
+          10,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          12,
+          7
+        ]
+      ],
+      "truth": 0,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1220,
+        1290,
+        1326,
+        1469,
+        1513
+      ],
+      "first_value": [
+        5,
+        "28125/15596896"
+      ],
+      "first_optimum": [
+        5,
+        "28125/15596896"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1220,
+          "cost": [
+            6,
+            "1265625/409975552"
+          ]
+        },
+        {
+          "edge": 1290,
+          "cost": [
+            6,
+            "1265625/10699470656"
+          ]
+        },
+        {
+          "edge": 1326,
+          "cost": [
+            6,
+            "1265625/409975552"
+          ]
+        },
+        {
+          "edge": 1469,
+          "cost": [
+            6,
+            "140625/218356544"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            6,
+            "421875/841156736"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": true,
+      "first_native_integer_cost": 69511864,
+      "second_native_integer_costs": [
+        26849676,
+        26390723
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          1,
+          "19885/14"
+        ],
+        [
+          1,
+          "214225/204"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": true,
+      "true_Z_edges": [
+        1220,
+        1326,
+        1513
+      ],
+      "true_X_edges": [
+        1403,
+        1423,
+        1469
+      ],
+      "first_X_equals_physical_projection": false,
+      "true_Z_fully_discounted": false,
+      "zero_Z_logical_one_edges": 0,
+      "zero_Z_count": 25,
+      "seconds": 0.9821194999967702
+    },
+    {
+      "index": 9,
+      "selection": {
+        "classes": [
+          0,
+          126,
+          194
+        ],
+        "groups": [
+          2388,
+          2387,
+          2287
+        ],
+        "options": [
+          13,
+          10,
+          2
+        ],
+        "single_rows": [
+          18551,
+          18533,
+          17613
+        ],
+        "truth": 0,
+        "predictions": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "archive": "block000.npz",
+        "row": 36029
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2387,
+          "instruction": 512,
+          "targets": [
+            66,
+            65
+          ],
+          "option": 10,
+          "pauli": "YY"
+        },
+        {
+          "group": 2287,
+          "instruction": 504,
+          "targets": [
+            52
+          ],
+          "option": 2,
+          "pauli": "Y"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          6,
+          6,
+          6
+        ],
+        [
+          8,
+          6,
+          6
+        ],
+        [
+          4,
+          10,
+          6
+        ],
+        [
+          6,
+          10,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          12,
+          7
+        ]
+      ],
+      "truth": 0,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1326,
+        1442,
+        1403,
+        1486,
+        1513
+      ],
+      "first_value": [
+        5,
+        "3125/318304"
+      ],
+      "first_optimum": [
+        5,
+        "3125/318304"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1326,
+          "cost": [
+            5,
+            "3125/318304"
+          ]
+        },
+        {
+          "edge": 1442,
+          "cost": [
+            5,
+            "3125/318304"
+          ]
+        },
+        {
+          "edge": 1403,
+          "cost": [
+            6,
+            "46875/31193792"
+          ]
+        },
+        {
+          "edge": 1486,
+          "cost": [
+            6,
+            "421875/1528495808"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            6,
+            "46875/17166464"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": false,
+      "first_native_integer_cost": 72086418,
+      "second_native_integer_costs": [
+        41925337,
+        39844713
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          2,
+          "705675/812"
+        ],
+        [
+          2,
+          "691125/3128"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": false,
+      "true_Z_edges": [
+        1326,
+        1442,
+        1513
+      ],
+      "true_X_edges": [
+        1290,
+        1320,
+        1469
+      ],
+      "first_X_equals_physical_projection": false,
+      "true_Z_fully_discounted": false,
+      "zero_Z_logical_one_edges": 0,
+      "zero_Z_count": 14,
+      "seconds": 0.7928338000056101
+    },
+    {
+      "index": 10,
+      "selection": {
+        "classes": [
+          0,
+          179,
+          336
+        ],
+        "groups": [
+          2388,
+          2406,
+          2408
+        ],
+        "options": [
+          13,
+          11,
+          10
+        ],
+        "single_rows": [
+          18551,
+          18819,
+          18848
+        ],
+        "truth": 1,
+        "predictions": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "archive": "block000.npz",
+        "row": 47255
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2406,
+          "instruction": 512,
+          "targets": [
+            50,
+            64
+          ],
+          "option": 11,
+          "pauli": "YZ"
+        },
+        {
+          "group": 2408,
+          "instruction": 512,
+          "targets": [
+            7,
+            21
+          ],
+          "option": 10,
+          "pauli": "YY"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          6,
+          2,
+          6
+        ],
+        [
+          8,
+          2,
+          6
+        ],
+        [
+          6,
+          4,
+          6
+        ],
+        [
+          6,
+          6,
+          6
+        ],
+        [
+          6,
+          8,
+          6
+        ],
+        [
+          4,
+          10,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          8,
+          7
+        ],
+        [
+          4,
+          12,
+          7
+        ]
+      ],
+      "truth": 1,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1167,
+        1214,
+        1444,
+        1320,
+        1469,
+        1513
+      ],
+      "first_value": [
+        6,
+        "1265625/606050816"
+      ],
+      "first_optimum": [
+        6,
+        "1265625/606050816"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1167,
+          "cost": [
+            7,
+            "18984375/27878337536"
+          ]
+        },
+        {
+          "edge": 1214,
+          "cost": [
+            7,
+            "56953125/364842591232"
+          ]
+        },
+        {
+          "edge": 1444,
+          "cost": [
+            7,
+            "6328125/48787090688"
+          ]
+        },
+        {
+          "edge": 1320,
+          "cost": [
+            6,
+            "421875/86578688"
+          ]
+        },
+        {
+          "edge": 1469,
+          "cost": [
+            6,
+            "421875/86578688"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            7,
+            "18984375/32684947456"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": true,
+      "first_native_integer_cost": 85557034,
+      "second_native_integer_costs": [
+        16761598,
+        18233580
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          0,
+          "556985/9"
+        ],
+        [
+          0,
+          "163057"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": true,
+      "true_Z_edges": [
+        1167,
+        1444,
+        1513
+      ],
+      "true_X_edges": [
+        1214,
+        1320,
+        1469
+      ],
+      "first_X_equals_physical_projection": true,
+      "true_Z_fully_discounted": true,
+      "zero_Z_logical_one_edges": 2,
+      "zero_Z_count": 37,
+      "seconds": 1.2484305999969365
+    },
+    {
+      "index": 11,
+      "selection": {
+        "classes": [
+          0,
+          181,
+          256
+        ],
+        "groups": [
+          2388,
+          2406,
+          2408
+        ],
+        "options": [
+          13,
+          10,
+          7
+        ],
+        "single_rows": [
+          18551,
+          18818,
+          18845
+        ],
+        "truth": 1,
+        "predictions": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "archive": "block000.npz",
+        "row": 47540
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2406,
+          "instruction": 512,
+          "targets": [
+            50,
+            64
+          ],
+          "option": 10,
+          "pauli": "YY"
+        },
+        {
+          "group": 2408,
+          "instruction": 512,
+          "targets": [
+            7,
+            21
+          ],
+          "option": 7,
+          "pauli": "XZ"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          6,
+          4,
+          6
+        ],
+        [
+          6,
+          6,
+          6
+        ],
+        [
+          4,
+          8,
+          6
+        ],
+        [
+          6,
+          8,
+          6
+        ],
+        [
+          4,
+          10,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          12,
+          7
+        ],
+        [
+          6,
+          2,
+          7
+        ]
+      ],
+      "truth": 1,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1392,
+        1284,
+        1320,
+        1469,
+        1513,
+        1400
+      ],
+      "first_value": [
+        6,
+        "50625/218356544"
+      ],
+      "first_optimum": [
+        6,
+        "50625/218356544"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1392,
+          "cost": [
+            6,
+            "625/90944"
+          ]
+        },
+        {
+          "edge": 1284,
+          "cost": [
+            7,
+            "2278125/5739657728"
+          ]
+        },
+        {
+          "edge": 1320,
+          "cost": [
+            6,
+            "16875/31193792"
+          ]
+        },
+        {
+          "edge": 1469,
+          "cost": [
+            6,
+            "16875/31193792"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            7,
+            "759375/11776194304"
+          ]
+        },
+        {
+          "edge": 1400,
+          "cost": [
+            7,
+            "18984375/341509634816"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": true,
+      "first_native_integer_cost": 82217585,
+      "second_native_integer_costs": [
+        17721466,
+        19541724
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          0,
+          "9431125/81"
+        ],
+        [
+          0,
+          "385769"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": true,
+      "true_Z_edges": [
+        1284,
+        1400,
+        1513
+      ],
+      "true_X_edges": [
+        1320,
+        1392,
+        1469
+      ],
+      "first_X_equals_physical_projection": true,
+      "true_Z_fully_discounted": true,
+      "zero_Z_logical_one_edges": 2,
+      "zero_Z_count": 37,
+      "seconds": 1.124897100002272
+    },
+    {
+      "index": 12,
+      "selection": {
+        "classes": [
+          0,
+          181,
+          258
+        ],
+        "groups": [
+          2388,
+          2406,
+          2386
+        ],
+        "options": [
+          13,
+          10,
+          13
+        ],
+        "single_rows": [
+          18551,
+          18818,
+          18521
+        ],
+        "truth": 0,
+        "predictions": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "archive": "block000.npz",
+        "row": 47542
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2406,
+          "instruction": 512,
+          "targets": [
+            50,
+            64
+          ],
+          "option": 10,
+          "pauli": "YY"
+        },
+        {
+          "group": 2386,
+          "instruction": 512,
+          "targets": [
+            36,
+            35
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          6,
+          4,
+          6
+        ],
+        [
+          4,
+          8,
+          6
+        ],
+        [
+          6,
+          8,
+          6
+        ],
+        [
+          4,
+          10,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          4,
+          7
+        ],
+        [
+          4,
+          12,
+          7
+        ]
+      ],
+      "truth": 0,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1392,
+        1284,
+        1421,
+        1320,
+        1469,
+        1513
+      ],
+      "first_value": [
+        6,
+        "1265625/1746852352"
+      ],
+      "first_optimum": [
+        6,
+        "1265625/1746852352"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1392,
+          "cost": [
+            6,
+            "15625/727552"
+          ]
+        },
+        {
+          "edge": 1284,
+          "cost": [
+            6,
+            "3796875/3868030208"
+          ]
+        },
+        {
+          "edge": 1421,
+          "cost": [
+            6,
+            "3796875/3868030208"
+          ]
+        },
+        {
+          "edge": 1320,
+          "cost": [
+            6,
+            "421875/249550336"
+          ]
+        },
+        {
+          "edge": 1469,
+          "cost": [
+            6,
+            "421875/249550336"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            7,
+            "18984375/94209554432"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": true,
+      "first_native_integer_cost": 83948713,
+      "second_native_integer_costs": [
+        19541724,
+        17849920
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          0,
+          "385769"
+        ],
+        [
+          0,
+          "506825/4"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": true,
+      "true_Z_edges": [
+        1284,
+        1421,
+        1513
+      ],
+      "true_X_edges": [
+        1320,
+        1392,
+        1469
+      ],
+      "first_X_equals_physical_projection": true,
+      "true_Z_fully_discounted": true,
+      "zero_Z_logical_one_edges": 2,
+      "zero_Z_count": 37,
+      "seconds": 0.9953411000024062
+    },
+    {
+      "index": 13,
+      "selection": {
+        "classes": [
+          0,
+          181,
+          316
+        ],
+        "groups": [
+          2388,
+          2406,
+          2408
+        ],
+        "options": [
+          13,
+          10,
+          6
+        ],
+        "single_rows": [
+          18551,
+          18818,
+          18844
+        ],
+        "truth": 1,
+        "predictions": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "archive": "block000.npz",
+        "row": 47600
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2406,
+          "instruction": 512,
+          "targets": [
+            50,
+            64
+          ],
+          "option": 10,
+          "pauli": "YY"
+        },
+        {
+          "group": 2408,
+          "instruction": 512,
+          "targets": [
+            7,
+            21
+          ],
+          "option": 6,
+          "pauli": "XY"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          6,
+          2,
+          6
+        ],
+        [
+          6,
+          4,
+          6
+        ],
+        [
+          6,
+          6,
+          6
+        ],
+        [
+          4,
+          8,
+          6
+        ],
+        [
+          6,
+          8,
+          6
+        ],
+        [
+          4,
+          10,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          12,
+          7
+        ]
+      ],
+      "truth": 1,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1167,
+        1392,
+        1284,
+        1320,
+        1469,
+        1513
+      ],
+      "first_value": [
+        6,
+        "1265625/7424122496"
+      ],
+      "first_optimum": [
+        6,
+        "1265625/7424122496"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1167,
+          "cost": [
+            7,
+            "18984375/341509634816"
+          ]
+        },
+        {
+          "edge": 1392,
+          "cost": [
+            6,
+            "15625/3092096"
+          ]
+        },
+        {
+          "edge": 1284,
+          "cost": [
+            7,
+            "56953125/195148362752"
+          ]
+        },
+        {
+          "edge": 1320,
+          "cost": [
+            6,
+            "421875/1060588928"
+          ]
+        },
+        {
+          "edge": 1469,
+          "cost": [
+            6,
+            "421875/1060588928"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            7,
+            "18984375/400390606336"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": true,
+      "first_native_integer_cost": 81750442,
+      "second_native_integer_costs": [
+        19422213,
+        19541724
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          0,
+          "9629675/27"
+        ],
+        [
+          0,
+          "385769"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": true,
+      "true_Z_edges": [
+        1167,
+        1284,
+        1513
+      ],
+      "true_X_edges": [
+        1320,
+        1392,
+        1469
+      ],
+      "first_X_equals_physical_projection": true,
+      "true_Z_fully_discounted": true,
+      "zero_Z_logical_one_edges": 2,
+      "zero_Z_count": 37,
+      "seconds": 1.1469627000042237
+    },
+    {
+      "index": 14,
+      "selection": {
+        "classes": [
+          0,
+          181,
+          331
+        ],
+        "groups": [
+          2388,
+          2406,
+          2408
+        ],
+        "options": [
+          13,
+          10,
+          11
+        ],
+        "single_rows": [
+          18551,
+          18818,
+          18849
+        ],
+        "truth": 1,
+        "predictions": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "archive": "block000.npz",
+        "row": 47615
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2406,
+          "instruction": 512,
+          "targets": [
+            50,
+            64
+          ],
+          "option": 10,
+          "pauli": "YY"
+        },
+        {
+          "group": 2408,
+          "instruction": 512,
+          "targets": [
+            7,
+            21
+          ],
+          "option": 11,
+          "pauli": "YZ"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          8,
+          2,
+          6
+        ],
+        [
+          6,
+          4,
+          6
+        ],
+        [
+          6,
+          6,
+          6
+        ],
+        [
+          4,
+          8,
+          6
+        ],
+        [
+          6,
+          8,
+          6
+        ],
+        [
+          4,
+          10,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          12,
+          7
+        ],
+        [
+          6,
+          2,
+          7
+        ]
+      ],
+      "truth": 1,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1214,
+        1284,
+        1320,
+        1469,
+        1513,
+        1400
+      ],
+      "first_value": [
+        6,
+        "16875/31193792"
+      ],
+      "first_optimum": [
+        6,
+        "16875/31193792"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1214,
+          "cost": [
+            7,
+            "759375/18778662784"
+          ]
+        },
+        {
+          "edge": 1284,
+          "cost": [
+            7,
+            "759375/819951104"
+          ]
+        },
+        {
+          "edge": 1320,
+          "cost": [
+            6,
+            "5625/4456256"
+          ]
+        },
+        {
+          "edge": 1469,
+          "cost": [
+            6,
+            "5625/4456256"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            7,
+            "253125/1682313472"
+          ]
+        },
+        {
+          "edge": 1400,
+          "cost": [
+            7,
+            "6328125/48787090688"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": true,
+      "first_native_integer_cost": 83504870,
+      "second_native_integer_costs": [
+        16761598,
+        18233580
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          0,
+          "556985/9"
+        ],
+        [
+          0,
+          "163057"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": true,
+      "true_Z_edges": [
+        1284,
+        1400,
+        1513
+      ],
+      "true_X_edges": [
+        1214,
+        1320,
+        1469
+      ],
+      "first_X_equals_physical_projection": true,
+      "true_Z_fully_discounted": true,
+      "zero_Z_logical_one_edges": 2,
+      "zero_Z_count": 37,
+      "seconds": 1.210169899990433
+    },
+    {
+      "index": 15,
+      "selection": {
+        "classes": [
+          0,
+          181,
+          336
+        ],
+        "groups": [
+          2388,
+          2406,
+          2408
+        ],
+        "options": [
+          13,
+          10,
+          10
+        ],
+        "single_rows": [
+          18551,
+          18818,
+          18848
+        ],
+        "truth": 1,
+        "predictions": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "archive": "block000.npz",
+        "row": 47620
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2406,
+          "instruction": 512,
+          "targets": [
+            50,
+            64
+          ],
+          "option": 10,
+          "pauli": "YY"
+        },
+        {
+          "group": 2408,
+          "instruction": 512,
+          "targets": [
+            7,
+            21
+          ],
+          "option": 10,
+          "pauli": "YY"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          6,
+          2,
+          6
+        ],
+        [
+          8,
+          2,
+          6
+        ],
+        [
+          6,
+          4,
+          6
+        ],
+        [
+          6,
+          6,
+          6
+        ],
+        [
+          4,
+          8,
+          6
+        ],
+        [
+          6,
+          8,
+          6
+        ],
+        [
+          4,
+          10,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          12,
+          7
+        ]
+      ],
+      "truth": 1,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1167,
+        1214,
+        1284,
+        1320,
+        1469,
+        1513
+      ],
+      "first_value": [
+        6,
+        "421875/1060588928"
+      ],
+      "first_optimum": [
+        6,
+        "421875/1060588928"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1167,
+          "cost": [
+            7,
+            "6328125/48787090688"
+          ]
+        },
+        {
+          "edge": 1214,
+          "cost": [
+            7,
+            "18984375/638474534656"
+          ]
+        },
+        {
+          "edge": 1284,
+          "cost": [
+            7,
+            "18984375/27878337536"
+          ]
+        },
+        {
+          "edge": 1320,
+          "cost": [
+            6,
+            "140625/151512704"
+          ]
+        },
+        {
+          "edge": 1469,
+          "cost": [
+            6,
+            "140625/151512704"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            7,
+            "6328125/57198658048"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": true,
+      "first_native_integer_cost": 83037727,
+      "second_native_integer_costs": [
+        14838699,
+        18233580
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          0,
+          "471295/27"
+        ],
+        [
+          0,
+          "163057"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": true,
+      "true_Z_edges": [
+        1167,
+        1284,
+        1513
+      ],
+      "true_X_edges": [
+        1214,
+        1320,
+        1469
+      ],
+      "first_X_equals_physical_projection": true,
+      "true_Z_fully_discounted": true,
+      "zero_Z_logical_one_edges": 2,
+      "zero_Z_count": 37,
+      "seconds": 1.2486859999917215
+    },
+    {
+      "index": 16,
+      "selection": {
+        "classes": [
+          0,
+          185,
+          262
+        ],
+        "groups": [
+          2388,
+          2341,
+          2279
+        ],
+        "options": [
+          13,
+          8,
+          2
+        ],
+        "single_rows": [
+          18551,
+          17841,
+          17589
+        ],
+        "truth": 0,
+        "predictions": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "archive": "block000.npz",
+        "row": 48263
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2341,
+          "instruction": 509,
+          "targets": [
+            49,
+            50
+          ],
+          "option": 8,
+          "pauli": "YI"
+        },
+        {
+          "group": 2279,
+          "instruction": 504,
+          "targets": [
+            35
+          ],
+          "option": 2,
+          "pauli": "Y"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          4,
+          4,
+          6
+        ],
+        [
+          6,
+          4,
+          6
+        ],
+        [
+          4,
+          8,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          12,
+          7
+        ]
+      ],
+      "truth": 0,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1284,
+        1417,
+        1392,
+        1469,
+        1513
+      ],
+      "first_value": [
+        5,
+        "28125/15596896"
+      ],
+      "first_optimum": [
+        5,
+        "28125/15596896"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1284,
+          "cost": [
+            5,
+            "28125/15596896"
+          ]
+        },
+        {
+          "edge": 1417,
+          "cost": [
+            5,
+            "28125/15596896"
+          ]
+        },
+        {
+          "edge": 1392,
+          "cost": [
+            6,
+            "140625/218356544"
+          ]
+        },
+        {
+          "edge": 1469,
+          "cost": [
+            6,
+            "140625/218356544"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            6,
+            "421875/841156736"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": false,
+      "first_native_integer_cost": 69511856,
+      "second_native_integer_costs": [
+        35107776,
+        32993559
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          1,
+          "4563365/14"
+        ],
+        [
+          1,
+          "4377125/54"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": false,
+      "true_Z_edges": [
+        1284,
+        1417,
+        1513
+      ],
+      "true_X_edges": [
+        1242,
+        1393,
+        1469
+      ],
+      "first_X_equals_physical_projection": false,
+      "true_Z_fully_discounted": false,
+      "zero_Z_logical_one_edges": 2,
+      "zero_Z_count": 26,
+      "seconds": 0.7046246999962023
+    },
+    {
+      "index": 17,
+      "selection": {
+        "classes": [
+          0,
+          188,
+          346
+        ],
+        "groups": [
+          2388,
+          2431,
+          2414
+        ],
+        "options": [
+          13,
+          8,
+          6
+        ],
+        "single_rows": [
+          18551,
+          19191,
+          18934
+        ],
+        "truth": 1,
+        "predictions": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "archive": "block000.npz",
+        "row": 48875
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2431,
+          "instruction": 515,
+          "targets": [
+            53,
+            39
+          ],
+          "option": 8,
+          "pauli": "YI"
+        },
+        {
+          "group": 2414,
+          "instruction": 512,
+          "targets": [
+            11,
+            25
+          ],
+          "option": 6,
+          "pauli": "XY"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          10,
+          2,
+          6
+        ],
+        [
+          10,
+          4,
+          6
+        ],
+        [
+          8,
+          6,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          12,
+          7
+        ],
+        [
+          6,
+          6,
+          7
+        ],
+        [
+          8,
+          4,
+          7
+        ]
+      ],
+      "truth": 1,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1183,
+        1254,
+        1469,
+        1513,
+        1538
+      ],
+      "first_value": [
+        5,
+        "253125/167746208"
+      ],
+      "first_optimum": [
+        5,
+        "253125/167746208"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1183,
+          "cost": [
+            6,
+            "3796875/7716325568"
+          ]
+        },
+        {
+          "edge": 1254,
+          "cost": [
+            6,
+            "11390625/115073898688"
+          ]
+        },
+        {
+          "edge": 1469,
+          "cost": [
+            6,
+            "1265625/2348446912"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            6,
+            "3796875/9046726528"
+          ]
+        },
+        {
+          "edge": 1538,
+          "cost": [
+            6,
+            "3796875/1991309824"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": true,
+      "first_native_integer_cost": 69241188,
+      "second_native_integer_costs": [
+        31992818,
+        35195096
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          1,
+          "2684475/64"
+        ],
+        [
+          2,
+          "21825/2108"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": true,
+      "true_Z_edges": [
+        1183,
+        1513,
+        1538
+      ],
+      "true_X_edges": [
+        1402,
+        1403,
+        1469
+      ],
+      "first_X_equals_physical_projection": false,
+      "true_Z_fully_discounted": false,
+      "zero_Z_logical_one_edges": 0,
+      "zero_Z_count": 26,
+      "seconds": 0.8897622000076808
+    },
+    {
+      "index": 18,
+      "selection": {
+        "classes": [
+          0,
+          189,
+          332
+        ],
+        "groups": [
+          2388,
+          2390,
+          2389
+        ],
+        "options": [
+          13,
+          13,
+          13
+        ],
+        "single_rows": [
+          18551,
+          18581,
+          18566
+        ],
+        "truth": 0,
+        "predictions": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "archive": "block000.npz",
+        "row": 49031
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2390,
+          "instruction": 512,
+          "targets": [
+            53,
+            52
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2389,
+          "instruction": 512,
+          "targets": [
+            23,
+            22
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          8,
+          2,
+          6
+        ],
+        [
+          8,
+          4,
+          6
+        ],
+        [
+          8,
+          6,
+          6
+        ],
+        [
+          8,
+          8,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          12,
+          7
+        ],
+        [
+          6,
+          2,
+          7
+        ],
+        [
+          6,
+          6,
+          7
+        ]
+      ],
+      "truth": 0,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1397,
+        1398,
+        1403,
+        1446,
+        1469,
+        1513
+      ],
+      "first_value": [
+        6,
+        "11390625/12263616512"
+      ],
+      "first_optimum": [
+        6,
+        "11390625/12263616512"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1397,
+          "cost": [
+            6,
+            "421875/40742912"
+          ]
+        },
+        {
+          "edge": 1398,
+          "cost": [
+            7,
+            "170859375/669900051968"
+          ]
+        },
+        {
+          "edge": 1403,
+          "cost": [
+            6,
+            "421875/40742912"
+          ]
+        },
+        {
+          "edge": 1446,
+          "cost": [
+            7,
+            "170859375/669900051968"
+          ]
+        },
+        {
+          "edge": 1469,
+          "cost": [
+            7,
+            "56953125/171690631168"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            7,
+            "170859375/661389524992"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": true,
+      "first_native_integer_cost": 84326101,
+      "second_native_integer_costs": [
+        20649270,
+        19557850
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          0,
+          "799765"
+        ],
+        [
+          0,
+          "10919775/28"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": true,
+      "true_Z_edges": [
+        1398,
+        1446,
+        1513
+      ],
+      "true_X_edges": [
+        1397,
+        1403,
+        1469
+      ],
+      "first_X_equals_physical_projection": true,
+      "true_Z_fully_discounted": true,
+      "zero_Z_logical_one_edges": 3,
+      "zero_Z_count": 32,
+      "seconds": 1.1541867999912938
+    },
+    {
+      "index": 19,
+      "selection": {
+        "classes": [
+          0,
+          189,
+          336
+        ],
+        "groups": [
+          2388,
+          2390,
+          2408
+        ],
+        "options": [
+          13,
+          13,
+          10
+        ],
+        "single_rows": [
+          18551,
+          18581,
+          18848
+        ],
+        "truth": 1,
+        "predictions": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "archive": "block000.npz",
+        "row": 49035
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2390,
+          "instruction": 512,
+          "targets": [
+            53,
+            52
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2408,
+          "instruction": 512,
+          "targets": [
+            7,
+            21
+          ],
+          "option": 10,
+          "pauli": "YY"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          6,
+          2,
+          6
+        ],
+        [
+          8,
+          2,
+          6
+        ],
+        [
+          6,
+          4,
+          6
+        ],
+        [
+          8,
+          6,
+          6
+        ],
+        [
+          8,
+          8,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          12,
+          7
+        ],
+        [
+          6,
+          6,
+          7
+        ]
+      ],
+      "truth": 1,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1167,
+        1214,
+        1403,
+        1446,
+        1469,
+        1513
+      ],
+      "first_value": [
+        6,
+        "3796875/8484711424"
+      ],
+      "first_optimum": [
+        6,
+        "3796875/8484711424"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1167,
+          "cost": [
+            7,
+            "56953125/390296725504"
+          ]
+        },
+        {
+          "edge": 1214,
+          "cost": [
+            6,
+            "1265625/1063681024"
+          ]
+        },
+        {
+          "edge": 1403,
+          "cost": [
+            6,
+            "1265625/1063681024"
+          ]
+        },
+        {
+          "edge": 1446,
+          "cost": [
+            7,
+            "56953125/463477361536"
+          ]
+        },
+        {
+          "edge": 1469,
+          "cost": [
+            7,
+            "18984375/118785959936"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            7,
+            "56953125/457589264384"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": true,
+      "first_native_integer_cost": 83216668,
+      "second_native_integer_costs": [
+        17849920,
+        19541724
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          0,
+          "506825/4"
+        ],
+        [
+          0,
+          "385769"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": true,
+      "true_Z_edges": [
+        1167,
+        1446,
+        1513
+      ],
+      "true_X_edges": [
+        1214,
+        1403,
+        1469
+      ],
+      "first_X_equals_physical_projection": true,
+      "true_Z_fully_discounted": true,
+      "zero_Z_logical_one_edges": 2,
+      "zero_Z_count": 37,
+      "seconds": 1.1477956000017002
+    },
+    {
+      "index": 20,
+      "selection": {
+        "classes": [
+          0,
+          189,
+          340
+        ],
+        "groups": [
+          2388,
+          2390,
+          2411
+        ],
+        "options": [
+          13,
+          13,
+          7
+        ],
+        "single_rows": [
+          18551,
+          18581,
+          18890
+        ],
+        "truth": 0,
+        "predictions": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "archive": "block000.npz",
+        "row": 49039
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2390,
+          "instruction": 512,
+          "targets": [
+            53,
+            52
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2411,
+          "instruction": 512,
+          "targets": [
+            24,
+            38
+          ],
+          "option": 7,
+          "pauli": "XZ"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          10,
+          2,
+          6
+        ],
+        [
+          8,
+          8,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          12,
+          7
+        ],
+        [
+          6,
+          6,
+          7
+        ],
+        [
+          8,
+          4,
+          7
+        ]
+      ],
+      "truth": 0,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1405,
+        1446,
+        1469,
+        1513
+      ],
+      "first_value": [
+        4,
+        "50625/727552"
+      ],
+      "first_optimum": [
+        4,
+        "50625/727552"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1405,
+          "cost": [
+            5,
+            "253125/58567936"
+          ]
+        },
+        {
+          "edge": 1446,
+          "cost": [
+            5,
+            "253125/23137408"
+          ]
+        },
+        {
+          "edge": 1469,
+          "cost": [
+            5,
+            "253125/10185728"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            5,
+            "253125/23137408"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": true,
+      "first_native_integer_cost": 59239489,
+      "second_native_integer_costs": [
+        39451305,
+        38872012
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          2,
+          "21825/128"
+        ],
+        [
+          2,
+          "982125/8432"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": true,
+      "true_Z_edges": [
+        1405,
+        1446,
+        1513
+      ],
+      "true_X_edges": [
+        1469
+      ],
+      "first_X_equals_physical_projection": true,
+      "true_Z_fully_discounted": false,
+      "zero_Z_logical_one_edges": 0,
+      "zero_Z_count": 13,
+      "seconds": 0.7012848000013037
+    },
+    {
+      "index": 21,
+      "selection": {
+        "classes": [
+          0,
+          189,
+          346
+        ],
+        "groups": [
+          2388,
+          2390,
+          2414
+        ],
+        "options": [
+          13,
+          13,
+          6
+        ],
+        "single_rows": [
+          18551,
+          18581,
+          18934
+        ],
+        "truth": 1,
+        "predictions": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "archive": "block000.npz",
+        "row": 49045
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2390,
+          "instruction": 512,
+          "targets": [
+            53,
+            52
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2414,
+          "instruction": 512,
+          "targets": [
+            11,
+            25
+          ],
+          "option": 6,
+          "pauli": "XY"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          10,
+          2,
+          6
+        ],
+        [
+          10,
+          4,
+          6
+        ],
+        [
+          8,
+          6,
+          6
+        ],
+        [
+          8,
+          8,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          12,
+          7
+        ],
+        [
+          6,
+          6,
+          7
+        ]
+      ],
+      "truth": 1,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1183,
+        1254,
+        1446,
+        1469,
+        1513
+      ],
+      "first_value": [
+        5,
+        "253125/86578688"
+      ],
+      "first_optimum": [
+        5,
+        "253125/86578688"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1183,
+          "cost": [
+            6,
+            "3796875/3982619648"
+          ]
+        },
+        {
+          "edge": 1254,
+          "cost": [
+            6,
+            "11390625/59392979968"
+          ]
+        },
+        {
+          "edge": 1446,
+          "cost": [
+            6,
+            "3796875/4729360832"
+          ]
+        },
+        {
+          "edge": 1469,
+          "cost": [
+            6,
+            "1265625/1212101632"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            6,
+            "3796875/4669278208"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": true,
+      "first_native_integer_cost": 70246045,
+      "second_native_integer_costs": [
+        30987961,
+        36199953
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          1,
+          "2684475/124"
+        ],
+        [
+          2,
+          "21825/1088"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": true,
+      "true_Z_edges": [
+        1183,
+        1446,
+        1513
+      ],
+      "true_X_edges": [
+        1402,
+        1403,
+        1469
+      ],
+      "first_X_equals_physical_projection": false,
+      "true_Z_fully_discounted": false,
+      "zero_Z_logical_one_edges": 0,
+      "zero_Z_count": 26,
+      "seconds": 0.8751578999945195
+    },
+    {
+      "index": 22,
+      "selection": {
+        "classes": [
+          0,
+          190,
+          346
+        ],
+        "groups": [
+          2388,
+          2367,
+          2414
+        ],
+        "options": [
+          13,
+          7,
+          6
+        ],
+        "single_rows": [
+          18551,
+          18230,
+          18934
+        ],
+        "truth": 1,
+        "predictions": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "archive": "block000.npz",
+        "row": 49218
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2367,
+          "instruction": 509,
+          "targets": [
+            52,
+            51
+          ],
+          "option": 7,
+          "pauli": "XZ"
+        },
+        {
+          "group": 2414,
+          "instruction": 512,
+          "targets": [
+            11,
+            25
+          ],
+          "option": 6,
+          "pauli": "XY"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          10,
+          2,
+          6
+        ],
+        [
+          10,
+          4,
+          6
+        ],
+        [
+          8,
+          6,
+          6
+        ],
+        [
+          6,
+          8,
+          6
+        ],
+        [
+          8,
+          8,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          12,
+          7
+        ],
+        [
+          6,
+          6,
+          7
+        ]
+      ],
+      "truth": 1,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1183,
+        1254,
+        1423,
+        1446,
+        1469,
+        1513
+      ],
+      "first_value": [
+        6,
+        "3796875/8484711424"
+      ],
+      "first_optimum": [
+        6,
+        "3796875/8484711424"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1183,
+          "cost": [
+            7,
+            "56953125/390296725504"
+          ]
+        },
+        {
+          "edge": 1254,
+          "cost": [
+            6,
+            "3796875/8484711424"
+          ]
+        },
+        {
+          "edge": 1423,
+          "cost": [
+            6,
+            "3796875/8484711424"
+          ]
+        },
+        {
+          "edge": 1446,
+          "cost": [
+            7,
+            "56953125/463477361536"
+          ]
+        },
+        {
+          "edge": 1469,
+          "cost": [
+            6,
+            "140625/24736768"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            7,
+            "56953125/457589264384"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": false,
+      "first_native_integer_cost": 83216668,
+      "second_native_integer_costs": [
+        23090186,
+        25725028
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          0,
+          "35892425/9"
+        ],
+        [
+          1,
+          "46075/68"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": false,
+      "true_Z_edges": [
+        1183,
+        1446,
+        1513
+      ],
+      "true_X_edges": [
+        1290,
+        1402,
+        1469
+      ],
+      "first_X_equals_physical_projection": false,
+      "true_Z_fully_discounted": false,
+      "zero_Z_logical_one_edges": 0,
+      "zero_Z_count": 36,
+      "seconds": 1.1437686999997823
+    },
+    {
+      "index": 23,
+      "selection": {
+        "classes": [
+          0,
+          194,
+          344
+        ],
+        "groups": [
+          2388,
+          2287,
+          2411
+        ],
+        "options": [
+          13,
+          2,
+          6
+        ],
+        "single_rows": [
+          18551,
+          17613,
+          18889
+        ],
+        "truth": 0,
+        "predictions": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "archive": "block000.npz",
+        "row": 49890
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2287,
+          "instruction": 504,
+          "targets": [
+            52
+          ],
+          "option": 2,
+          "pauli": "Y"
+        },
+        {
+          "group": 2411,
+          "instruction": 512,
+          "targets": [
+            24,
+            38
+          ],
+          "option": 6,
+          "pauli": "XY"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          10,
+          2,
+          6
+        ],
+        [
+          8,
+          4,
+          6
+        ],
+        [
+          6,
+          6,
+          6
+        ],
+        [
+          6,
+          8,
+          6
+        ],
+        [
+          8,
+          8,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          12,
+          7
+        ]
+      ],
+      "truth": 0,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1220,
+        1442,
+        1423,
+        1469,
+        1513
+      ],
+      "first_value": [
+        5,
+        "28125/15596896"
+      ],
+      "first_optimum": [
+        5,
+        "28125/15596896"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1220,
+          "cost": [
+            6,
+            "1265625/1024016896"
+          ]
+        },
+        {
+          "edge": 1442,
+          "cost": [
+            6,
+            "3796875/5739657728"
+          ]
+        },
+        {
+          "edge": 1423,
+          "cost": [
+            5,
+            "3125/136416"
+          ]
+        },
+        {
+          "edge": 1469,
+          "cost": [
+            5,
+            "3125/136416"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            6,
+            "421875/841156736"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": true,
+      "first_native_integer_cost": 69511856,
+      "second_native_integer_costs": [
+        31706282,
+        30974237
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          1,
+          "4377125/126"
+        ],
+        [
+          1,
+          "4377125/204"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": true,
+      "true_Z_edges": [
+        1220,
+        1442,
+        1513
+      ],
+      "true_X_edges": [
+        1290,
+        1403,
+        1469
+      ],
+      "first_X_equals_physical_projection": false,
+      "true_Z_fully_discounted": false,
+      "zero_Z_logical_one_edges": 0,
+      "zero_Z_count": 25,
+      "seconds": 0.8960747999954037
+    },
+    {
+      "index": 24,
+      "selection": {
+        "classes": [
+          0,
+          194,
+          346
+        ],
+        "groups": [
+          2388,
+          2287,
+          2414
+        ],
+        "options": [
+          13,
+          2,
+          6
+        ],
+        "single_rows": [
+          18551,
+          17613,
+          18934
+        ],
+        "truth": 1,
+        "predictions": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "archive": "block000.npz",
+        "row": 49892
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2287,
+          "instruction": 504,
+          "targets": [
+            52
+          ],
+          "option": 2,
+          "pauli": "Y"
+        },
+        {
+          "group": 2414,
+          "instruction": 512,
+          "targets": [
+            11,
+            25
+          ],
+          "option": 6,
+          "pauli": "XY"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          10,
+          2,
+          6
+        ],
+        [
+          10,
+          4,
+          6
+        ],
+        [
+          6,
+          6,
+          6
+        ],
+        [
+          8,
+          6,
+          6
+        ],
+        [
+          6,
+          8,
+          6
+        ],
+        [
+          8,
+          8,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          12,
+          7
+        ]
+      ],
+      "truth": 1,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1183,
+        1254,
+        1442,
+        1423,
+        1469,
+        1513
+      ],
+      "first_value": [
+        6,
+        "421875/1060588928"
+      ],
+      "first_optimum": [
+        6,
+        "421875/1060588928"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1183,
+          "cost": [
+            7,
+            "6328125/48787090688"
+          ]
+        },
+        {
+          "edge": 1254,
+          "cost": [
+            6,
+            "421875/1060588928"
+          ]
+        },
+        {
+          "edge": 1442,
+          "cost": [
+            7,
+            "56953125/390296725504"
+          ]
+        },
+        {
+          "edge": 1423,
+          "cost": [
+            6,
+            "421875/1060588928"
+          ]
+        },
+        {
+          "edge": 1469,
+          "cost": [
+            6,
+            "15625/3092096"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            7,
+            "6328125/57198658048"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": false,
+      "first_native_integer_cost": 83037719,
+      "second_native_integer_costs": [
+        21782042,
+        30974237
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          0,
+          "15171025/9"
+        ],
+        [
+          1,
+          "4377125/204"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": false,
+      "true_Z_edges": [
+        1183,
+        1442,
+        1513
+      ],
+      "true_X_edges": [
+        1290,
+        1402,
+        1469
+      ],
+      "first_X_equals_physical_projection": false,
+      "true_Z_fully_discounted": false,
+      "zero_Z_logical_one_edges": 0,
+      "zero_Z_count": 36,
+      "seconds": 1.1232141999935266
+    },
+    {
+      "index": 25,
+      "selection": {
+        "classes": [
+          0,
+          197,
+          278
+        ],
+        "groups": [
+          2388,
+          2412,
+          2414
+        ],
+        "options": [
+          13,
+          6,
+          7
+        ],
+        "single_rows": [
+          18551,
+          18904,
+          18935
+        ],
+        "truth": 1,
+        "predictions": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "archive": "block000.npz",
+        "row": 50317
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2412,
+          "instruction": 512,
+          "targets": [
+            54,
+            68
+          ],
+          "option": 6,
+          "pauli": "XY"
+        },
+        {
+          "group": 2414,
+          "instruction": 512,
+          "targets": [
+            11,
+            25
+          ],
+          "option": 7,
+          "pauli": "XZ"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          10,
+          4,
+          6
+        ],
+        [
+          10,
+          6,
+          6
+        ],
+        [
+          8,
+          8,
+          6
+        ],
+        [
+          8,
+          10,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          12,
+          7
+        ],
+        [
+          10,
+          2,
+          7
+        ]
+      ],
+      "truth": 1,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1402,
+        1296,
+        1361,
+        1513,
+        1409
+      ],
+      "first_value": [
+        5,
+        "3375/2228128"
+      ],
+      "first_optimum": [
+        5,
+        "3375/2228128"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1402,
+          "cost": [
+            6,
+            "16875/42652736"
+          ]
+        },
+        {
+          "edge": 1296,
+          "cost": [
+            6,
+            "151875/58567936"
+          ]
+        },
+        {
+          "edge": 1361,
+          "cost": [
+            6,
+            "151875/1528495808"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            6,
+            "50625/120165248"
+          ]
+        },
+        {
+          "edge": 1409,
+          "cost": [
+            6,
+            "1265625/3484792192"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": true,
+      "first_native_integer_cost": 69246962,
+      "second_native_integer_costs": [
+        30859507,
+        34975381
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          1,
+          "1850125/93"
+        ],
+        [
+          2,
+          "7275/812"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": true,
+      "true_Z_edges": [
+        1296,
+        1409,
+        1513
+      ],
+      "true_X_edges": [
+        1402,
+        1448,
+        1469
+      ],
+      "first_X_equals_physical_projection": false,
+      "true_Z_fully_discounted": false,
+      "zero_Z_logical_one_edges": 2,
+      "zero_Z_count": 26,
+      "seconds": 0.9230746999965049
+    },
+    {
+      "index": 26,
+      "selection": {
+        "classes": [
+          0,
+          197,
+          281
+        ],
+        "groups": [
+          2388,
+          2412,
+          2396
+        ],
+        "options": [
+          13,
+          6,
+          2
+        ],
+        "single_rows": [
+          18551,
+          18904,
+          18660
+        ],
+        "truth": 0,
+        "predictions": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "archive": "block000.npz",
+        "row": 50320
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2412,
+          "instruction": 512,
+          "targets": [
+            54,
+            68
+          ],
+          "option": 6,
+          "pauli": "XY"
+        },
+        {
+          "group": 2396,
+          "instruction": 512,
+          "targets": [
+            27,
+            26
+          ],
+          "option": 2,
+          "pauli": "IY"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          10,
+          4,
+          6
+        ],
+        [
+          12,
+          4,
+          6
+        ],
+        [
+          10,
+          6,
+          6
+        ],
+        [
+          8,
+          8,
+          6
+        ],
+        [
+          8,
+          10,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          12,
+          7
+        ],
+        [
+          10,
+          2,
+          7
+        ]
+      ],
+      "truth": 0,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1402,
+        1407,
+        1296,
+        1361,
+        1513
+      ],
+      "first_value": [
+        5,
+        "84375/17825024"
+      ],
+      "first_optimum": [
+        5,
+        "84375/17825024"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1402,
+          "cost": [
+            6,
+            "421875/341221888"
+          ]
+        },
+        {
+          "edge": 1407,
+          "cost": [
+            6,
+            "1265625/973691936"
+          ]
+        },
+        {
+          "edge": 1296,
+          "cost": [
+            6,
+            "16875/4302592"
+          ]
+        },
+        {
+          "edge": 1361,
+          "cost": [
+            6,
+            "3796875/12227966464"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            6,
+            "1265625/961321984"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": true,
+      "first_native_integer_cost": 70978090,
+      "second_native_integer_costs": [
+        33274634,
+        32560254
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          2,
+          "2375/812"
+        ],
+        [
+          1,
+          "1889075/31"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": true,
+      "true_Z_edges": [
+        1296,
+        1407,
+        1513
+      ],
+      "true_X_edges": [
+        1402,
+        1448,
+        1469
+      ],
+      "first_X_equals_physical_projection": false,
+      "true_Z_fully_discounted": false,
+      "zero_Z_logical_one_edges": 2,
+      "zero_Z_count": 26,
+      "seconds": 1.001854899994214
+    },
+    {
+      "index": 27,
+      "selection": {
+        "classes": [
+          0,
+          197,
+          283
+        ],
+        "groups": [
+          2388,
+          2412,
+          2393
+        ],
+        "options": [
+          13,
+          6,
+          13
+        ],
+        "single_rows": [
+          18551,
+          18904,
+          18626
+        ],
+        "truth": 0,
+        "predictions": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "archive": "block000.npz",
+        "row": 50322
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2412,
+          "instruction": 512,
+          "targets": [
+            54,
+            68
+          ],
+          "option": 6,
+          "pauli": "XY"
+        },
+        {
+          "group": 2393,
+          "instruction": 512,
+          "targets": [
+            40,
+            39
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          10,
+          4,
+          6
+        ],
+        [
+          8,
+          8,
+          6
+        ],
+        [
+          8,
+          10,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          12,
+          7
+        ],
+        [
+          8,
+          4,
+          7
+        ]
+      ],
+      "truth": 0,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1402,
+        1296,
+        1428,
+        1361,
+        1513
+      ],
+      "first_value": [
+        5,
+        "84375/17825024"
+      ],
+      "first_optimum": [
+        5,
+        "84375/17825024"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1402,
+          "cost": [
+            6,
+            "421875/341221888"
+          ]
+        },
+        {
+          "edge": 1296,
+          "cost": [
+            5,
+            "253125/39469696"
+          ]
+        },
+        {
+          "edge": 1428,
+          "cost": [
+            5,
+            "253125/39469696"
+          ]
+        },
+        {
+          "edge": 1361,
+          "cost": [
+            6,
+            "3796875/12227966464"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            6,
+            "1265625/961321984"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": true,
+      "first_native_integer_cost": 70978090,
+      "second_native_integer_costs": [
+        34975381,
+        30987961
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          2,
+          "7275/812"
+        ],
+        [
+          1,
+          "2684475/124"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": true,
+      "true_Z_edges": [
+        1296,
+        1428,
+        1513
+      ],
+      "true_X_edges": [
+        1402,
+        1448,
+        1469
+      ],
+      "first_X_equals_physical_projection": false,
+      "true_Z_fully_discounted": false,
+      "zero_Z_logical_one_edges": 2,
+      "zero_Z_count": 26,
+      "seconds": 0.7480013000022154
+    },
+    {
+      "index": 28,
+      "selection": {
+        "classes": [
+          0,
+          197,
+          284
+        ],
+        "groups": [
+          2388,
+          2412,
+          2351
+        ],
+        "options": [
+          13,
+          6,
+          8
+        ],
+        "single_rows": [
+          18551,
+          18904,
+          17991
+        ],
+        "truth": 0,
+        "predictions": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "archive": "block000.npz",
+        "row": 50323
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2412,
+          "instruction": 512,
+          "targets": [
+            54,
+            68
+          ],
+          "option": 6,
+          "pauli": "XY"
+        },
+        {
+          "group": 2351,
+          "instruction": 509,
+          "targets": [
+            40,
+            41
+          ],
+          "option": 8,
+          "pauli": "YI"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          10,
+          4,
+          6
+        ],
+        [
+          12,
+          4,
+          6
+        ],
+        [
+          8,
+          8,
+          6
+        ],
+        [
+          8,
+          10,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          12,
+          7
+        ]
+      ],
+      "truth": 0,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1402,
+        1296,
+        1260,
+        1361,
+        1513
+      ],
+      "first_value": [
+        5,
+        "28125/15596896"
+      ],
+      "first_optimum": [
+        5,
+        "28125/15596896"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1402,
+          "cost": [
+            6,
+            "140625/298569152"
+          ]
+        },
+        {
+          "edge": 1296,
+          "cost": [
+            6,
+            "1265625/409975552"
+          ]
+        },
+        {
+          "edge": 1260,
+          "cost": [
+            6,
+            "1265625/409975552"
+          ]
+        },
+        {
+          "edge": 1361,
+          "cost": [
+            6,
+            "1265625/10699470656"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            6,
+            "421875/841156736"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": true,
+      "first_native_integer_cost": 69511864,
+      "second_native_integer_costs": [
+        33274634,
+        32560254
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          2,
+          "2375/812"
+        ],
+        [
+          1,
+          "1889075/31"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": true,
+      "true_Z_edges": [
+        1260,
+        1296,
+        1513
+      ],
+      "true_X_edges": [
+        1402,
+        1448,
+        1469
+      ],
+      "first_X_equals_physical_projection": false,
+      "true_Z_fully_discounted": false,
+      "zero_Z_logical_one_edges": 2,
+      "zero_Z_count": 26,
+      "seconds": 0.8466716999973869
+    },
+    {
+      "index": 29,
+      "selection": {
+        "classes": [
+          0,
+          197,
+          288
+        ],
+        "groups": [
+          2388,
+          2412,
+          2414
+        ],
+        "options": [
+          13,
+          6,
+          11
+        ],
+        "single_rows": [
+          18551,
+          18904,
+          18939
+        ],
+        "truth": 1,
+        "predictions": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "archive": "block000.npz",
+        "row": 50327
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2412,
+          "instruction": 512,
+          "targets": [
+            54,
+            68
+          ],
+          "option": 6,
+          "pauli": "XY"
+        },
+        {
+          "group": 2414,
+          "instruction": 512,
+          "targets": [
+            11,
+            25
+          ],
+          "option": 11,
+          "pauli": "YZ"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          12,
+          2,
+          6
+        ],
+        [
+          10,
+          4,
+          6
+        ],
+        [
+          10,
+          6,
+          6
+        ],
+        [
+          8,
+          8,
+          6
+        ],
+        [
+          8,
+          10,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          12,
+          7
+        ],
+        [
+          10,
+          2,
+          7
+        ]
+      ],
+      "truth": 1,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1226,
+        1296,
+        1361,
+        1513,
+        1409
+      ],
+      "first_value": [
+        5,
+        "1125/318304"
+      ],
+      "first_optimum": [
+        5,
+        "1125/318304"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1226,
+          "cost": [
+            6,
+            "50625/298569152"
+          ]
+        },
+        {
+          "edge": 1296,
+          "cost": [
+            6,
+            "50625/8366848"
+          ]
+        },
+        {
+          "edge": 1361,
+          "cost": [
+            6,
+            "50625/218356544"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            6,
+            "16875/17166464"
+          ]
+        },
+        {
+          "edge": 1409,
+          "cost": [
+            6,
+            "421875/497827456"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": true,
+      "first_native_integer_cost": 70534247,
+      "second_native_integer_costs": [
+        29899639,
+        33667237
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          1,
+          "327795/31"
+        ],
+        [
+          2,
+          "3075/812"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": true,
+      "true_Z_edges": [
+        1296,
+        1409,
+        1513
+      ],
+      "true_X_edges": [
+        1226,
+        1448,
+        1469
+      ],
+      "first_X_equals_physical_projection": false,
+      "true_Z_fully_discounted": false,
+      "zero_Z_logical_one_edges": 2,
+      "zero_Z_count": 26,
+      "seconds": 1.0023714999988442
+    },
+    {
+      "index": 30,
+      "selection": {
+        "classes": [
+          0,
+          197,
+          289
+        ],
+        "groups": [
+          2388,
+          2412,
+          2372
+        ],
+        "options": [
+          13,
+          6,
+          7
+        ],
+        "single_rows": [
+          18551,
+          18904,
+          18305
+        ],
+        "truth": 0,
+        "predictions": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "archive": "block000.npz",
+        "row": 50328
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2412,
+          "instruction": 512,
+          "targets": [
+            54,
+            68
+          ],
+          "option": 6,
+          "pauli": "XY"
+        },
+        {
+          "group": 2372,
+          "instruction": 509,
+          "targets": [
+            26,
+            25
+          ],
+          "option": 7,
+          "pauli": "XZ"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          12,
+          2,
+          6
+        ],
+        [
+          10,
+          4,
+          6
+        ],
+        [
+          12,
+          4,
+          6
+        ],
+        [
+          10,
+          6,
+          6
+        ],
+        [
+          8,
+          8,
+          6
+        ],
+        [
+          8,
+          10,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          12,
+          7
+        ],
+        [
+          10,
+          2,
+          7
+        ]
+      ],
+      "truth": 0,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1226,
+        1407,
+        1296,
+        1361,
+        1513
+      ],
+      "first_value": [
+        5,
+        "28125/2546432"
+      ],
+      "first_optimum": [
+        5,
+        "28125/2546432"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1226,
+          "cost": [
+            6,
+            "1265625/2388553216"
+          ]
+        },
+        {
+          "edge": 1407,
+          "cost": [
+            6,
+            "421875/139098848"
+          ]
+        },
+        {
+          "edge": 1296,
+          "cost": [
+            6,
+            "5625/614656"
+          ]
+        },
+        {
+          "edge": 1361,
+          "cost": [
+            6,
+            "1265625/1746852352"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            6,
+            "421875/137331712"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": true,
+      "first_native_integer_cost": 72265375,
+      "second_native_integer_costs": [
+        31922163,
+        31644713
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          2,
+          "975/812"
+        ],
+        [
+          1,
+          "1033815/31"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": true,
+      "true_Z_edges": [
+        1296,
+        1407,
+        1513
+      ],
+      "true_X_edges": [
+        1226,
+        1448,
+        1469
+      ],
+      "first_X_equals_physical_projection": false,
+      "true_Z_fully_discounted": false,
+      "zero_Z_logical_one_edges": 2,
+      "zero_Z_count": 26,
+      "seconds": 1.1210656000039307
+    },
+    {
+      "index": 31,
+      "selection": {
+        "classes": [
+          0,
+          197,
+          346
+        ],
+        "groups": [
+          2388,
+          2412,
+          2414
+        ],
+        "options": [
+          13,
+          6,
+          6
+        ],
+        "single_rows": [
+          18551,
+          18904,
+          18934
+        ],
+        "truth": 1,
+        "predictions": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "archive": "block000.npz",
+        "row": 50385
+      },
+      "faults": [
+        {
+          "group": 2388,
+          "instruction": 512,
+          "targets": [
+            96,
+            95
+          ],
+          "option": 13,
+          "pauli": "ZX"
+        },
+        {
+          "group": 2412,
+          "instruction": 512,
+          "targets": [
+            54,
+            68
+          ],
+          "option": 6,
+          "pauli": "XY"
+        },
+        {
+          "group": 2414,
+          "instruction": 512,
+          "targets": [
+            11,
+            25
+          ],
+          "option": 6,
+          "pauli": "XY"
+        }
+      ],
+      "syndrome_coordinates": [
+        [
+          10,
+          2,
+          6
+        ],
+        [
+          10,
+          4,
+          6
+        ],
+        [
+          10,
+          6,
+          6
+        ],
+        [
+          8,
+          8,
+          6
+        ],
+        [
+          8,
+          10,
+          6
+        ],
+        [
+          6,
+          12,
+          6
+        ],
+        [
+          4,
+          12,
+          7
+        ]
+      ],
+      "truth": 1,
+      "literal_injection_samples": 4,
+      "first_edges": [
+        1183,
+        1402,
+        1296,
+        1361,
+        1513
+      ],
+      "first_value": [
+        5,
+        "84375/75756352"
+      ],
+      "first_optimum": [
+        5,
+        "84375/75756352"
+      ],
+      "first_exclusions": [
+        {
+          "edge": 1183,
+          "cost": [
+            6,
+            "1265625/3484792192"
+          ]
+        },
+        {
+          "edge": 1402,
+          "cost": [
+            6,
+            "421875/1450193024"
+          ]
+        },
+        {
+          "edge": 1296,
+          "cost": [
+            6,
+            "3796875/1991309824"
+          ]
+        },
+        {
+          "edge": 1361,
+          "cost": [
+            6,
+            "3796875/51968857472"
+          ]
+        },
+        {
+          "edge": 1513,
+          "cost": [
+            6,
+            "1265625/4085618432"
+          ]
+        }
+      ],
+      "first_asymptotically_unique": true,
+      "first_native_integer_cost": 68779819,
+      "second_native_integer_costs": [
+        32560254,
+        34975381
+      ],
+      "native_second_strictly_wrong": true,
+      "second_leading_costs": [
+        [
+          1,
+          "1889075/31"
+        ],
+        [
+          2,
+          "7275/812"
+        ]
+      ],
+      "second_leading_strictly_wrong": true,
+      "asymptotic_failure_proved": true,
+      "true_Z_edges": [
+        1183,
+        1296,
+        1513
+      ],
+      "true_X_edges": [
+        1402,
+        1448,
+        1469
+      ],
+      "first_X_equals_physical_projection": false,
+      "true_Z_fully_discounted": false,
+      "zero_Z_logical_one_edges": 2,
+      "zero_Z_count": 26,
+      "seconds": 0.9031728000118164
+    }
+  ],
+  "leading_coefficients_sha256": "177d32622baf7dbd055a5c3fa943ef4b3fad8e767c5e5dd8f0d2cbeea74cd61e",
+  "certificate_sha256": {
+    "diagnostics/case00.json": "ec196c47f854aa52e53a5beb10db7f9c57ec370ba4b72319a42d5a1245de59b0",
+    "diagnostics/case00_exclude1397.json": "ba837bfce2c1625537da01b597e061377ea18319014c5a81129f8d6f87040028",
+    "diagnostics/case00_exclude1398.json": "6bb3ff3e9e12423c97ed0e6c33453a5eea15699515a329961340fc0b536a54a3",
+    "diagnostics/case00_exclude1423.json": "2e23cb2065ba24124dceb8a74723ce725561eb6865d65a4f91d2e201824bd637",
+    "diagnostics/case00_exclude1467.json": "fab44eb09130b8f64a74e0c3b63f74747a8fcc124bdb729e8960acba64554bcc",
+    "diagnostics/case00_exclude1469.json": "d9a03dacaa7bc28190af5103a54f1d6b6345d75189324d7b88626f1e8eff8ace",
+    "diagnostics/case00_exclude1513.json": "e263c654d22c2912a40e249c2345c17dc842b57849c165491dd57b2fdc41edb1",
+    "diagnostics/case00_first.json": "f8c500ac6c6c1b1c1d0eabd728a54e6e2706a8de6257192f6653ee9fbef812a8",
+    "diagnostics/case00_second.json": "d1c1463e7f8da2007646aa66dd322cdff597f64b803c3af8eaf2ba29e977e3f5",
+    "diagnostics/case01.json": "993e77dc368426aeeb743412e6874fd6b4ae0baa820619047ec84ed6b9df8cba",
+    "diagnostics/case01_exclude1167.json": "ee013c1fb184093ca991c7c7d9e246716237b51c6eda1913223e599943e4583d",
+    "diagnostics/case01_exclude1214.json": "1564a41d7952e82c661d5d702ef9e05dbacc6d207ba92404bd15329dfb97ea5a",
+    "diagnostics/case01_exclude1423.json": "6bc71d2bb6a651ca703ab56f9bc31e0a381669b85aa01229e949724696678409",
+    "diagnostics/case01_exclude1467.json": "b4165d179a53168486d42f1d63cc366ee598ca518503c624d62b898f35c73b6f",
+    "diagnostics/case01_exclude1469.json": "59f05975f488581b9c96ce229bb53654dee8f0199bd129ee634befd6e2593fff",
+    "diagnostics/case01_exclude1513.json": "d35eb839896c5f556ff18faa61bec81dc1aca2a232e58654c846d23e66819ec9",
+    "diagnostics/case01_first.json": "a07112b01f4812c4c62fb1c74881f84c4f0bf15a1bfa741d0cd10a491cf74e00",
+    "diagnostics/case01_second.json": "c37c8f34ca09429be9e125790ecbab612c038db8524b7b8c667b1de4c2676f03",
+    "diagnostics/case02.json": "cd9e089e5a1e71141ae9dd6e278e9dbe6a8739343a2ba4ab5a93d6f86e94fb5d",
+    "diagnostics/case02_exclude1421.json": "a99afdb5e633ef5800bc04aaa429d10e188511f52ac32f128c3c32e555de6074",
+    "diagnostics/case02_exclude1440.json": "981a634d5e9bf8e21a80280243ff19e602e52c2901964dc343cb7e67f55b0334",
+    "diagnostics/case02_exclude1463.json": "af5eac2c224ddaf324fa80e0d56b4f95a09bbd1ec5c81c14abe58e7d41d53190",
+    "diagnostics/case02_exclude1486.json": "d995ff6eeb2a2cf1dc572700c306e64142ebf2fcda99d95853b87e398039c50c",
+    "diagnostics/case02_exclude1513.json": "828bfe0deddb4624f4a97e220bd138162641d448406e6d1dbbec3b608642c82b",
+    "diagnostics/case02_first.json": "9a02feaf2def4d61503d0bdf6988551aed0c3ccf4843d7c7980c33cd2d6e4126",
+    "diagnostics/case02_second.json": "458a6c16572bcef03924fca8db5ad8137dbef37cafc63b32da77dfed6e457498",
+    "diagnostics/case03.json": "e79652ad9e5529b53907fef4428904ecb490605e49c83b2239ca7befb6c96a8c",
+    "diagnostics/case03_exclude1248.json": "0295b6532e59f0f7b155960a15aef053edb081562a14ee7ec07483058740eb77",
+    "diagnostics/case03_exclude1440.json": "b70063e6120e0cfa8d84ee3a8bdf75e06d502a9ea2f8991908638fa6b8739dcf",
+    "diagnostics/case03_exclude1463.json": "b5b307de44bb629b72e988c1f4c63c7c64c66728a68687de0a309c16c3c73efe",
+    "diagnostics/case03_exclude1486.json": "f2e96d3be2cb00a9082e4f4f2c683cdb95b9ecdb623ce9a64b6afecad3e75c9d",
+    "diagnostics/case03_exclude1513.json": "c843bf346b5642d368cb02eefa6891c54ab095760629439bb69fd48ad5d661d8",
+    "diagnostics/case03_first.json": "4ff300df06ca8f3f93583daf278215f3f768984c4b6daf24382cbbc78b687b10",
+    "diagnostics/case03_second.json": "8363729d8f5d8b00a9e4500d6cf208850f71a09fa83c17f5ecb2321a33aa5417",
+    "diagnostics/case04.json": "ddbe178f63d29d687a7850e2fa558f9c3dab7ec5851759acc90f840b3d02870b",
+    "diagnostics/case04_exclude1395.json": "677d8e7ad95f5221360c23e95aa8818b8c216123c7ce179c642e78eb74480aaa",
+    "diagnostics/case04_exclude1440.json": "7d21373d6c5028001623d8d1d172c62aa4a75ec21c4006f50edd150c71abef4f",
+    "diagnostics/case04_exclude1463.json": "1e74f698ae8233c12f596ba20bbd053843001893c2e45a9ad48c4160dcd10860",
+    "diagnostics/case04_exclude1486.json": "532610100be8930ffc6152ca73f58b649dc0390370d73f17d95c99bbbd41fb96",
+    "diagnostics/case04_exclude1513.json": "8aea6723112f9b4b9374306283b11d0ee22780bc92c494f1bbe26703478ce4dc",
+    "diagnostics/case04_first.json": "62112ae1d91b4ef6a1bbd4a68b657020509cf99b3596c1161303ecd847950b63",
+    "diagnostics/case04_second.json": "ad5888b18e00afc8068ae054a2b0200f53c00548652a4d7ee07f79e4d627b794",
+    "diagnostics/case05.json": "ddf4ff4bbae71ad815d429948174edc90c76146e17dec9a0725c082c4fb0be74",
+    "diagnostics/case05_exclude1208.json": "d1b4169ec70ce31d1df96385ece1047cb41ddc04f6ce66014f773b6fab93c3cb",
+    "diagnostics/case05_exclude1440.json": "bf4442b34d6d872f41911025aa9dd0b582f0e936c2a21639a92e5ad4e11f166a",
+    "diagnostics/case05_exclude1463.json": "2f0aebb2ceae274b90b7a9c0325915cd6f88149ffa0e1ba96d707d77aab60952",
+    "diagnostics/case05_exclude1486.json": "74e098f4527be79838fcee3fdd852b519a2835e98d6a6502424422bb4b9a9fb5",
+    "diagnostics/case05_exclude1513.json": "655631a975157782f72eef794e1e3d5f25a41802f958591a97b00d591bb54df9",
+    "diagnostics/case05_first.json": "b686e3045b5aa6694c190e3f66e90ba15cd17e821ab78b7bf7a80dbdcbfa8019",
+    "diagnostics/case05_second.json": "1b41ad2b08b00b6d0c304924f16eed9bb75a0a30bbd14a21b9719e320a39f651",
+    "diagnostics/case06.json": "c365568e217f61d1968cdeff462d8860dbb4a645afb67be1b3ce2d99fe8d9d62",
+    "diagnostics/case06_exclude1220.json": "703c2de78ee78bc63a54e42ccf1dd6bd6274c1771ce172beb2f90944cc4d9cad",
+    "diagnostics/case06_exclude1290.json": "58a530d1cb7e9c1e3e68568a777df6617663208b8023922061ba935bf3af5287",
+    "diagnostics/case06_exclude1463.json": "d6c1eb07c058ad79c314080081fc0f5a64909dfdc93ac6ee17bcc13aec9bd650",
+    "diagnostics/case06_exclude1486.json": "e0d7c2e650a0522fcfe01f689221def74c60f7dc2d136e443acee9d9d251d92c",
+    "diagnostics/case06_exclude1513.json": "2c483d6b1ce687dd24b8c4ee809c16c9f1c5b2a8149ddde4fe674578547d3d45",
+    "diagnostics/case06_first.json": "7fa37557a3b3610ff0f2337306e503355690819f3757c805b3b34894c1e1c9ab",
+    "diagnostics/case06_second.json": "a3333ca691807cb78af6e8eb57ecf047ebe702485ccbdfd9c16385f794b6191d",
+    "diagnostics/case07.json": "c930e6c8e4843c07d2ab9d533a97658ba6c5bcb5ef2a22ad6882411e61097391",
+    "diagnostics/case07_exclude1220.json": "d8fb99338b148d8b0a830bc97fe9fc1dd6216449e6209d7eda74c211a8a82047",
+    "diagnostics/case07_exclude1254.json": "783c05a3a86ba0e6986760c153049417b0f2a65f6838a0be69eb70620b380d5c",
+    "diagnostics/case07_exclude1472.json": "bf90134cffb8f73a2af46226c3a97214f7a8f255a501adae5939818b70b32fef",
+    "diagnostics/case07_exclude1513.json": "3def9004063d5ce57105975eaff308682aa1bcc7502f948c31559a9a1c62366a",
+    "diagnostics/case07_first.json": "31e4baa2d356022bf14b58f76db6b1ca0ec8eebc84e15bfb5b149f97fea22bda",
+    "diagnostics/case07_second.json": "461ad1b14418437442a79904ec0ff65708a90652d1896f3678c0ea3b4111f4a4",
+    "diagnostics/case08.json": "c30292fdecf5369c4936dc8d0e59dadb9c0ba5dcf7951e5d61dce37892135181",
+    "diagnostics/case08_exclude1220.json": "43c7fa3c0fb26494b87896f4c70465364dc319ff8aa97fc1ddfe4dfb823b9854",
+    "diagnostics/case08_exclude1290.json": "38d56a445de23b9f1192459319c3789bb296f8430379e1fb29b4407cfe93cc5c",
+    "diagnostics/case08_exclude1326.json": "975879076a183bd21aa13109038d769d0f5ddc509cff7987a1608092eaa07326",
+    "diagnostics/case08_exclude1469.json": "66c05e9fb018b98c48794ed3bcc67dd939be970a6ff9ba12ca6a572a05e7e4b0",
+    "diagnostics/case08_exclude1513.json": "024361c916cf2971b21ff0e580c962792c4d3cfcbe37dd33ae1edef2cdfd72a5",
+    "diagnostics/case08_first.json": "2f6f2a19b8034cfffde6af539898ce68fdc711a761d54aa2f3779239cb85ca57",
+    "diagnostics/case08_second.json": "bf514bb004d2d32ac33bbac548249e31b6382a9a30682ac43573584f936cf0e6",
+    "diagnostics/case09.json": "4c210a67b230bdd5857cb443be7ed32ea284738135c5daab5f76e58ff74b7fc6",
+    "diagnostics/case09_exclude1326.json": "b0df639c082fb58297467e2a3e3550647d7ec91c79d7bd92f904c11188e72075",
+    "diagnostics/case09_exclude1403.json": "0e14f7ffa6fed0c6151b3f48877276441a4103cb25029900268faaf951ea3339",
+    "diagnostics/case09_exclude1442.json": "3e3d913c5cb2f6f13af8a0baae18d354ec06f2925eddcd9e9379d82e178d5179",
+    "diagnostics/case09_exclude1486.json": "85e4d559e152e2c0b1fc401932f68a8975170744463d5a2ed51887a4bd4875bd",
+    "diagnostics/case09_exclude1513.json": "6367f9d726ed563c2bbaee6b593c5802ba01c81149657ebc1dd3e0ce3fe38de2",
+    "diagnostics/case09_first.json": "325b278aa1890d7a15ef87518ca0bb9dd6877a8ee7f1e0c2d6c09d0c44285064",
+    "diagnostics/case09_second.json": "e646f062bf329e0247b478d59c0085d965a130e1cb52d72f095bc34c0eff4a08",
+    "diagnostics/case10.json": "65dbecb25e19d406a16f9e9936dad660628345269c533062cf98f44d67c0fe98",
+    "diagnostics/case10_exclude1167.json": "abea6030d3f38df3136230e4f45d3d109a1f3e149cb8d840c17e5d8d7bd9513e",
+    "diagnostics/case10_exclude1214.json": "4bbe538fd0be5300ce47a04fdc5a9e338f88085c76be221e118763722eced02e",
+    "diagnostics/case10_exclude1320.json": "9bef9e5f41fa1f74de40ae3a094892ec8c9769bf9f3eaa0ebc7324a0492fb3a4",
+    "diagnostics/case10_exclude1444.json": "6a9a1fb8e185ccac614fcb91a95a5d3f1242826f4013e8ce96e0e8966abce622",
+    "diagnostics/case10_exclude1469.json": "8902e0645697c9d5878611be6076d06bb4df613d084667c83c4546fcd458e2fe",
+    "diagnostics/case10_exclude1513.json": "53f0711317c69ea545fac2009ccdc55b6088494fb33c6afe3d099baca3f86d89",
+    "diagnostics/case10_first.json": "0c183cdb2564185087672bd6449d292727a916d76bde26721fb3b11ea863ed8d",
+    "diagnostics/case10_second.json": "bba2184e4ca406c4baa6e37df18dbba8876f8661dad4b9669a382ef6d1c1a11b",
+    "diagnostics/case11.json": "4e571ab3c331fc724cf2b0bce4a03f451c44786ef2e3739f12b045b121769132",
+    "diagnostics/case11_exclude1284.json": "bfe1149025381832364724c886b7d306397fe841686ee37cc51d313d8054d7a2",
+    "diagnostics/case11_exclude1320.json": "85e66a9a338814da496859e45c995fdde249d5968c625ca2f888b6d20dd1864c",
+    "diagnostics/case11_exclude1392.json": "27ccc5d9de5433d7de89cdde1a37301544939ba1a316e7ca6a89354ac004cde2",
+    "diagnostics/case11_exclude1400.json": "50947c14ca6e5ce998484f3a5de7685da4fe035dc11240bf9b5d875aeae49c02",
+    "diagnostics/case11_exclude1469.json": "619e67dd71fd3ac73e0a946c161ee3d7a343c05726bd1c82594ca20fdb9e42ff",
+    "diagnostics/case11_exclude1513.json": "ae05c1ccf72b396ceb4d8ebff5c5871ce8af925be3e758d64ec18d67dc87ec99",
+    "diagnostics/case11_first.json": "8eb19fa1968f440b0db6a390fc40090b557dd76dff5f6034913205f7a48676a3",
+    "diagnostics/case11_second.json": "f8e0f4ddb3b345bf7b7e849a96035d0a639871822aa46992e9fe1dcfc717516d",
+    "diagnostics/case12.json": "3b22413bdcffd083f0eafebed4b47550639738f9eda2ae9b1e19ecc435f37273",
+    "diagnostics/case12_exclude1284.json": "d5baebe990e6cf032b0bf59506e5e48b6bddea97841dd68e5bb53234af118752",
+    "diagnostics/case12_exclude1320.json": "ce3948f7d150f63beac8cee9ff0be569eb578cf4b93f47aedd31926974480154",
+    "diagnostics/case12_exclude1392.json": "aacd27d05741d1d899ff9b31a5cd606ad7a45bb5b64fde79c7b4286bbbfcb07a",
+    "diagnostics/case12_exclude1421.json": "42ac162d60ff83d60e83c2bac7469b623a12a189df40ebd6f68df8853e106925",
+    "diagnostics/case12_exclude1469.json": "71c64cd8f3ac944355a58ef9dcbdb636c36a9cffc56bf7d3f51a9f2f6ca4dfef",
+    "diagnostics/case12_exclude1513.json": "03ace815a2ac157b07b48776b360782e479b4166e79cffe745eb2d2fbbea5ae2",
+    "diagnostics/case12_first.json": "35204178e228edcdacdce4e27c760f23b2c538a4479604bc04265a5e8adf12dd",
+    "diagnostics/case12_second.json": "5f9e734d484ab7ae8fa0faf60d73109bbe2399818a795d45b28585451e719868",
+    "diagnostics/case13.json": "5e16b3c9c7309cc75ddd10e87a043bb7a7d2c095ebb7eeed03cb9ca21ab02ecd",
+    "diagnostics/case13_exclude1167.json": "7664556d9d78b60facf26a88fdb50cbfa40c69c75db4bd9cb63c2766bb784059",
+    "diagnostics/case13_exclude1284.json": "3e6218b07959a21971181d277a8f6843d6e6c9d5e108f13bf6b2edbb82a5f3f4",
+    "diagnostics/case13_exclude1320.json": "8394c9cc48f046069dc77d85927511b754d5cc84ec43cb3717336e159a684a8e",
+    "diagnostics/case13_exclude1392.json": "c86c13ab2789bddd450c4932d4f5af65fa264fe6962bce4e10150dcceb9379cb",
+    "diagnostics/case13_exclude1469.json": "03700c3d8331e6957065fda2ad571faae98b9ad0bcf61e0eff86621fdc0fbbf5",
+    "diagnostics/case13_exclude1513.json": "b1c2c5aa5c98afe4e56282eb7d885c8e8a9534859edf6a02079ef2b83fb550a2",
+    "diagnostics/case13_first.json": "51540326d7cd58d3d21797a7991f28524e93d3ec262a1d83dd04be11d8adef47",
+    "diagnostics/case13_second.json": "38a3afe119beae2a7b4e366f4a67483f1b5203908270c2a7921197abba1d2899",
+    "diagnostics/case14.json": "2018798fb3c5845b0ab5a8a916c5d83c3d74cc4b5b7513d708a42d629a202171",
+    "diagnostics/case14_exclude1214.json": "3e6f99145329744e76c68e863a40c4f5ea8e1927989f69c1f389d712aa9c94cf",
+    "diagnostics/case14_exclude1284.json": "216392437fa6a4142617c1d3677fb48b591234b92d3283a8501ec0550bea280f",
+    "diagnostics/case14_exclude1320.json": "fb930886750b864cb677dd4a2ea1c987d9010e93bd10d7137531f9b71cbb386e",
+    "diagnostics/case14_exclude1400.json": "db9f4c0f91784bd86d09a9eded7e5890f473354903841dac8ae9f3186d64f98f",
+    "diagnostics/case14_exclude1469.json": "61125b0a5e0a5138e85b30af94c7f91feae1717c8ce946cf44741969101bef34",
+    "diagnostics/case14_exclude1513.json": "7daf9e3a3dd730dc4e6dbfa129aa8dfe73d462ca86376a33bd3c4690bfd82240",
+    "diagnostics/case14_first.json": "baa0ae178ce389005453c3be888c96931a57ad4a957f92ee1a2af1f4e4b11512",
+    "diagnostics/case14_second.json": "ff45cf701087f53ad5e9040b1732e4e362a9fd3af6c63de030be33d9587453a7",
+    "diagnostics/case15.json": "bda8f4cf5cfa9240895af0664210b6600775d4e29818a789ca5786eaa9f801b3",
+    "diagnostics/case15_exclude1167.json": "ffae864250c86a991ed5b1abc3efb312bc3f2baf5a5f43ce5f6319e080fac9d0",
+    "diagnostics/case15_exclude1214.json": "fd66f2d2f815202604f0aad223f4df5d7e50d96717d36d629bb63a79e6bce6e0",
+    "diagnostics/case15_exclude1284.json": "ac1ae25c500e24b969f5d9c72aa760f6bdb26b872410a6b22842db586539698f",
+    "diagnostics/case15_exclude1320.json": "d1788cce82f2c71a65c912f482de2d0a4fa7fbff9464474948a622da674095a3",
+    "diagnostics/case15_exclude1469.json": "44ee1ab2231431c3b1a1f255c2d54d4082240097a97043102d6dfb67035e152b",
+    "diagnostics/case15_exclude1513.json": "f9ffc30b0770a461c2fa18060753a211223616ab481f89d04993ee067bd51fc8",
+    "diagnostics/case15_first.json": "7f61d02b46567dfa21288789969bb930b391687e38de8ad6893dd77a69fc03de",
+    "diagnostics/case15_second.json": "57ac72f52279ebefeaf94a8dd9c02c0f3212c329edeab577c61d02e9ec97e234",
+    "diagnostics/case16.json": "9e5453b966594d98bbc34689e14354d3b70687af1c1580148d3f336e6d188b53",
+    "diagnostics/case16_exclude1284.json": "9d9bf0cff5a3a7749cb13f6a96f1a681c2e9e9db56261ab1903f89b79e081863",
+    "diagnostics/case16_exclude1392.json": "6237d0a00ab9209085abfc88aa878b048ee13abe8e2c6cf00a9258dec42a0904",
+    "diagnostics/case16_exclude1417.json": "cf69ca25f992450ce9e8789f98cc4bc540f3e66d800e0de8decb1c50380682bd",
+    "diagnostics/case16_exclude1469.json": "c19dae45f1cbbd5641d2031a0bda0fdce64691c00f46b7b18da044658fb82e5f",
+    "diagnostics/case16_exclude1513.json": "b9d3a156ea8316b9bbccab613586b3570bbb2ecd5e0c32cd97dd5c5235df38c5",
+    "diagnostics/case16_first.json": "c1e138b241210ed7fc3657eb5498f3c872d7f75e047eebeaa7b49131aefe7c26",
+    "diagnostics/case16_second.json": "531adb933ec89c0dd56ded8639e37ab9aeb7f2ca23268c130133805cdb8c15af",
+    "diagnostics/case17.json": "b4b5749ddb7aa840b22d2fb81ec8bffd1a40b0122f359cd1a2c87c27aed9660c",
+    "diagnostics/case17_exclude1183.json": "707f0a59f1f3deb4a8f27bccee4b165fd313005d27a2ede55c28e5c368b0c161",
+    "diagnostics/case17_exclude1254.json": "e96aeb98f7f13385cdda061f47d58e9dac609ada2d1774b78b411f6769e6065b",
+    "diagnostics/case17_exclude1469.json": "861216c598cec267a51d43c5d999a3ad72bfa0cd078a5a147a77d69ea03c293d",
+    "diagnostics/case17_exclude1513.json": "d1fc7ef38d1a06cb0d8b08dc5b0abff02b0d1728702d01de945af46f36294669",
+    "diagnostics/case17_exclude1538.json": "f0e0422805426e541ddb2bdb2a5e72d336c94e48b3f2c406cf3a2eee8ef4be50",
+    "diagnostics/case17_first.json": "b89ff1d49588c66ae08da57fd9af529ee4e4fbdeb4c4517699bbeb838db0a40d",
+    "diagnostics/case17_second.json": "af67606b1d4af29bfcefd243c42db065e0ba2fb722f0b67db08404550557776d",
+    "diagnostics/case18.json": "490f0e2c3741c146893f83922d47d812fb65958c08a835a4925ece3783cacadf",
+    "diagnostics/case18_exclude1397.json": "a4f87c58169d94a91ed777dc649154da6febe797a0d51332d5a95f04a678d606",
+    "diagnostics/case18_exclude1398.json": "2fb06d28b8bcf5f78bd9d010ce93190fe5419967e4a81975640a87bf7e85aa1b",
+    "diagnostics/case18_exclude1403.json": "ab1c9b05a571d9a0e5fe2d69128d1ba3b1773e7c2096fcd4a7ab66f8d1a15696",
+    "diagnostics/case18_exclude1446.json": "6b99865dc4f21537857686e05b64cde0018535c41c774fc738bd69c9fad7245c",
+    "diagnostics/case18_exclude1469.json": "3c3c874c523a056d0a7ead83a1f4cf833112ff3ee88135cb291fae10b9af4c7d",
+    "diagnostics/case18_exclude1513.json": "093765734524654fb567e5a7065875f81b242c25dbf0ba97297bfa9989b06c8c",
+    "diagnostics/case18_first.json": "4b082eb162f52cb9ae5ba3eac5357ff9977cb79c4ca7b344a334b7bad0c83078",
+    "diagnostics/case18_second.json": "73958c36ac78ff19c846b118efa603ccd428664372deb4dcd494d7c848b09838",
+    "diagnostics/case19.json": "cc5330734d45c4b9bc81df6f8500aab2f82d52a7d3270e7dc50480d3991bdf8f",
+    "diagnostics/case19_exclude1167.json": "7a6446228c40814964a71fcf08947f728b970a8d607e102be34b76ac6b94a09d",
+    "diagnostics/case19_exclude1214.json": "315ccba4c5679ec797bc3b9075c159a1be59eab3c8a65e8784d310bd4b748d83",
+    "diagnostics/case19_exclude1403.json": "1e8818e8239f60a5c40ec945610e71c4e4188a9abf7d8a6c45cddaa2e488a783",
+    "diagnostics/case19_exclude1446.json": "f3b318b8985fabf31d2622c8c8bbc9c4fd0765fc9dd9ff7146e23e6e86758a78",
+    "diagnostics/case19_exclude1469.json": "51994c6ccf1cbd71737186e9040d682c51efd62a4833f83ee7e28a35fe86503c",
+    "diagnostics/case19_exclude1513.json": "2f976f85e69a6da5c2fa7491c5ec7d9f252d35ac493c359b79d7addaa299cfe4",
+    "diagnostics/case19_first.json": "061809831cd946b6cff94803ff2f8c2a8e68a1dee8fc89fb52960f4feebe1dc0",
+    "diagnostics/case19_second.json": "2662489ca1f8ee6566ea5eccfb612288ab39edb5642025aad0e63fc3f311be9b",
+    "diagnostics/case20.json": "6cf46688c9f045c64d4d6e2fc53fd6804f9422db63d21ff64435f4b8fe26e6f9",
+    "diagnostics/case20_exclude1405.json": "eddcb12138c8699956eb4497e4a762611b19dc8738b54a033eebc9c0ecaad95f",
+    "diagnostics/case20_exclude1446.json": "4119856892203171cc9a7b9a4694dda1a6a891970c0c62544b83df6c9a8062af",
+    "diagnostics/case20_exclude1469.json": "d21a010a31d240cc42d809fd3cfac7e10a54961e558d3a9e69deff2382f9e182",
+    "diagnostics/case20_exclude1513.json": "c0f0c730f6d6515093f46b3f0f5dc8c9685f5bd02f115769449e0406d119b6a3",
+    "diagnostics/case20_first.json": "7dbc49bc416cd11f59bedc8ce84fd1082f4d1ea5b9b97a2a16576f200767b9af",
+    "diagnostics/case20_second.json": "b0e4facc5145f3e92b0f63243869888752615d24aed003a930db913d77248b06",
+    "diagnostics/case21.json": "075ec7550d9275d11488d78e9480690647706e17585d74ae19d03b31844319fd",
+    "diagnostics/case21_exclude1183.json": "ed3a8029ca701d158d0982d888533d32558d44b10cb7609157c3216f173a9b39",
+    "diagnostics/case21_exclude1254.json": "cee96e377facf0a604bdb8d64e1319dff0a8298041b8731989b81be76247f87b",
+    "diagnostics/case21_exclude1446.json": "27126e73eeace9a595e97d5dde184de55cf9edb144e802df117c154ca3805d13",
+    "diagnostics/case21_exclude1469.json": "e7863551d35ec31cd72496bb05b28a31635f1a26f345a0d6a121869a13d7a95a",
+    "diagnostics/case21_exclude1513.json": "0bfd9dfbef781b65f8c90928bb68c67d512956916995a2c95516ebdee4e0db37",
+    "diagnostics/case21_first.json": "89fb92ce2837165734251419de216681d59028bff4123e4b37e4035ea52c8d9d",
+    "diagnostics/case21_second.json": "9d51df6beeedbb36a7ce29052809ce52481e0ac7ea673d8b3f8523ccaf91323b",
+    "diagnostics/case22.json": "f0ab693eb93f252e08efc50eff92e4d8f059c0a1a82fb10ff1c86b0d63bcefa0",
+    "diagnostics/case22_exclude1183.json": "9041d0fb210086a6e159bf8807bc997540caedb598ad2ca3e57de90b99771f4e",
+    "diagnostics/case22_exclude1254.json": "c206bafce1ec52099321dc0a32f8dd4422577afe9810bfa17fefe853bc37c3bf",
+    "diagnostics/case22_exclude1423.json": "2c07645f852823a054e36d7686f0ab2b5fbe9f78f68c75bd7bc5f0d0457a76f9",
+    "diagnostics/case22_exclude1446.json": "1948e261f78ed2d901ea15cefba0d13bdf455f20506116a3bc6c04b0ca54893f",
+    "diagnostics/case22_exclude1469.json": "01c651b1c4b0eed9ff5a2629e88f29dca5c98898e4c69726c93082ddcc9673c2",
+    "diagnostics/case22_exclude1513.json": "8625efd1540a69bb63b753f392bef62f674d6380a93c55ef5a778e4583f891a7",
+    "diagnostics/case22_first.json": "a27da7e4e7460a6757a88c4db50ee39c99e8bca866841c0dc84f416484a93efd",
+    "diagnostics/case22_second.json": "3ee7a155f8ac7aca7d993ea234cd91cc88e5a63fc91e2178ed656e46430da1b3",
+    "diagnostics/case23.json": "640b41eb511101c174f7677c654431232c4c458b2c0d240f936268c165881c7b",
+    "diagnostics/case23_exclude1220.json": "69c0fd9125aa12e4594483b866290ae5a538c4263af39f3835accf2a91c00cd1",
+    "diagnostics/case23_exclude1423.json": "d51f175a93a064265e1a58b3b08327b0deda8fa13876212a35613d643506bcbf",
+    "diagnostics/case23_exclude1442.json": "6f3b72f73ce2852cc83bbb63759bf0d7761f2c8e8cb82298c326833cc453dcd4",
+    "diagnostics/case23_exclude1469.json": "03c784d03c1fc12e6b626b94bbe4cb80f64db8d2614df830c1ca37bcd85da930",
+    "diagnostics/case23_exclude1513.json": "8aa56fe5bf233c4a9da6aa8ded6aba615ee4f0af36ce750a4d9fd8bc27c93364",
+    "diagnostics/case23_first.json": "01d5a156651a59f4beb28ccc883f80146c49e571c319f1aa7a9a1e6b1ec00542",
+    "diagnostics/case23_second.json": "2f1acfd12147989d9cebef409824658cad124637e0a5584d6fbe548c955738a4",
+    "diagnostics/case24.json": "0accddcd65da6b8529231e2a85356107f38b4b6c17609bdcdc4c7ca71af0198e",
+    "diagnostics/case24_exclude1183.json": "9c809ee740844e20a1bb619906fe4e0ab3dd557f356662eebb189d65367413de",
+    "diagnostics/case24_exclude1254.json": "2d572faca92bd4ce5f5547e2b1e99c6ee227312f23bac8fb157e3bc16caf8496",
+    "diagnostics/case24_exclude1423.json": "232b0c44ea57ffbc85d499b732e7165d6f5c1d874fbbf8c507c23c54620966de",
+    "diagnostics/case24_exclude1442.json": "258824dfd90e58907fd52466a760f97807d363be300d17bff7c688f2625cd11a",
+    "diagnostics/case24_exclude1469.json": "7490bdfb26156205a5e48fbe974def7ba1d238eef561ddbd508369f3b6f38d7b",
+    "diagnostics/case24_exclude1513.json": "d52c668d99955fc4659a577413b203126533c4cdf5da94745785aa8daf7bf2cb",
+    "diagnostics/case24_first.json": "8edae148ae687a79bcb768968ec7cd652297af13398551eb1b78fc6d1c30437e",
+    "diagnostics/case24_second.json": "2ba12a85a77ee1e8d738c4d50bc4be11db4ac7ece901a279effdbd0b73f77a60",
+    "diagnostics/case25.json": "075f804caf5f16ad7696d0f5f61d154d214573d3a671e90db2431090602ef162",
+    "diagnostics/case25_exclude1296.json": "baf336d1f6962b9b259e6bdc8fdc0b33d4a619660f20eecdd9690446704032ca",
+    "diagnostics/case25_exclude1361.json": "98cf3bd97a8382097c573e5bc341cb13e03ff49a7ca523db97a058adb4e8b5ee",
+    "diagnostics/case25_exclude1402.json": "3db20d31b5dc6746bee544d33910de884d30c4a5b504cef2529d1e865276e6e2",
+    "diagnostics/case25_exclude1409.json": "a055d0e3a0164c72555b5ba1c0c1365c0c9701b9cd19f02065cf5499f68f70d0",
+    "diagnostics/case25_exclude1513.json": "b2306d810d3389fa66316c495fde692dc4b580385b1dd67620784dd3313a6dd8",
+    "diagnostics/case25_first.json": "57b0b85d1b17ae29631a5794dadc733250ac32c72c21148dde2398b98bf4c1ef",
+    "diagnostics/case25_second.json": "3aae80bcf5835d89bba10248ba0f7d5a1ec74aaa12957a65ff4edf44c783fbc4",
+    "diagnostics/case26.json": "b80372f3adec0ec4cc850af1f9b83cfedb5258e34158aca85fe253443fe2ca2b",
+    "diagnostics/case26_exclude1296.json": "0575479e044ba7314f6032205a64076651b7ea5706483d3880d86be1564ce4c2",
+    "diagnostics/case26_exclude1361.json": "0883fd5f695690d43a61ff2de37c162fb5560489dc349af013ac22c230541dfe",
+    "diagnostics/case26_exclude1402.json": "f832bf191ec265c8e73b0d752cc72ac8c9c5bb30644c1d774248ea12bf3be5d2",
+    "diagnostics/case26_exclude1407.json": "4aea43f526730cc4531bb16a26976c50cf2fd7912ff646f7b2e84fcfe45c23f8",
+    "diagnostics/case26_exclude1513.json": "caffe975b24e57ae06076a171f92479c9e367c0ce4682e95028b63e616aa2a0b",
+    "diagnostics/case26_first.json": "e9e5936c83ee6089385676503ef24fab91cccd4e16a9353e7936752ad8669d71",
+    "diagnostics/case26_second.json": "bdc38e99a1ccc73fbc4b8accf4c60399aa3a4f7d8bac5a0aad0a8ae74e773880",
+    "diagnostics/case27.json": "97cce20d55e1f298c2784ef465e07934b137c3b9f32b6515eedccc8a7fd0681d",
+    "diagnostics/case27_exclude1296.json": "ee4eb126425b3e9aa710950aae6980c38dadd2afd83020872489c57a3afd0b70",
+    "diagnostics/case27_exclude1361.json": "1f2ea4f10f45f08458c88bcaba3fa62e17c13da3e31c9928d8c47dc9c33ef80e",
+    "diagnostics/case27_exclude1402.json": "af685ae8f757cefefccd2eceafaab6651bee3f7946f77d5dfa1631bdd8b19f8e",
+    "diagnostics/case27_exclude1428.json": "f217e9e74ea4c53bbcf8c571f368014a9895e03c47c361fff88189b3884187ed",
+    "diagnostics/case27_exclude1513.json": "c4cd9c25621ba79dab35bb61a47874659517bcab42d367109c8e2bec1cbf6adf",
+    "diagnostics/case27_first.json": "548a0369bcf3ddb27ffdc7321bf391f23c6372360d58aaeeb9cfdf8ac97d80b4",
+    "diagnostics/case27_second.json": "de9e1caa209c1658c7a74611822b552bfd8bada161bc8e1162b6bd4986570419",
+    "diagnostics/case28.json": "2ec7ae5ef0d4f393646d776998b60e6f987015ec5485cb409f9dcb79d7e1f91a",
+    "diagnostics/case28_exclude1260.json": "1414caffc3907ba5e326d7f6a59381e4c13f6368a9a7ed24037ba81b0965a278",
+    "diagnostics/case28_exclude1296.json": "c52f4d6163c11b2b0d9b614cc9ed312cb1365b7e827244df1068a0e613210b54",
+    "diagnostics/case28_exclude1361.json": "9bd186459b67021c3b1ef2e784342a540b6d212a4e0ff510365fe0cf23c86012",
+    "diagnostics/case28_exclude1402.json": "5ccdc4249a861d1003649850f669487eee844924a616d440e288d3336de14fb9",
+    "diagnostics/case28_exclude1513.json": "f595c136a7d33334cb4139bdfa4f0d8b98fcf655547a519dc0964e0d486b2de9",
+    "diagnostics/case28_first.json": "175d7e8233a74a384597fd6dae6ce35d04e2aae0c4fc2b04f86c0a924f4ffe0c",
+    "diagnostics/case28_second.json": "fa406e77afce135cd402d134a600144e744455b1e9725cf38ed0a1c18a1708da",
+    "diagnostics/case29.json": "c3b72d6e4e1df23fd937270073dd96f757fce11dafeeb8876639cadd116f83b7",
+    "diagnostics/case29_exclude1226.json": "afad6308cf92cf8d29ba85d8ee21fc4a4b6e17243f82275a7cd9bdf9a4aa5b36",
+    "diagnostics/case29_exclude1296.json": "198f9fe03ba7c918bf79cbc8a979d563bdc569cd32bbaf5c0cf37ff5987494e6",
+    "diagnostics/case29_exclude1361.json": "bb43c7dfabffa5055569ff7dd26c2d3a702e31d803b029cea5b5b754dfb112a9",
+    "diagnostics/case29_exclude1409.json": "cab4b72858fe7a2ddd05cffe05789fdde422e2f867c0d9d29632e0408186ff2c",
+    "diagnostics/case29_exclude1513.json": "b1029730aa274c4ed6f5964d7da164ea63193fefed008f35d5a34c9547021141",
+    "diagnostics/case29_first.json": "fc93e64355345db4c5f20b367800ba9b0640416950d336e852a655c3e9a45156",
+    "diagnostics/case29_second.json": "1f0f333ff90a4c85b3932d635971e90c7dea21ded088e2e1a4e054984560f159",
+    "diagnostics/case30.json": "076db730dc30d844c717eaf01469050c377079ae8e13fa43bc510dba589fb4c3",
+    "diagnostics/case30_exclude1226.json": "d5f23c79fb2553359dc69cff3064a8558401f2916449d803aeba8bb525b88bb1",
+    "diagnostics/case30_exclude1296.json": "0962075a2c90b95767c0c0a5f2613b645eeeeecc4a152bb6ec3d644c519fec00",
+    "diagnostics/case30_exclude1361.json": "556eff2ab9f5ae8a29b39877c5996fed41e35ac3504d75fcc78a62c7a0e8cf26",
+    "diagnostics/case30_exclude1407.json": "a97b4e705d8be2831c44fb0b0609b2b504f2158f884fa35940e8349f6d8d6e92",
+    "diagnostics/case30_exclude1513.json": "84515fae3de2b80d6126c2b780ef21dfacafe431cc6fd189cd98bc84b8d28e8e",
+    "diagnostics/case30_first.json": "cea0e66a3e0f596617dfee833751e43cba50b0526a8bc42b374ce76d155c602c",
+    "diagnostics/case30_second.json": "e68eeb5c2d28d8de08de24751d45dafb1621c105b558c6b138758a2e4878bede",
+    "diagnostics/case31.json": "c24707ee8accac763a1e4d1dec8507b907fda968378a92619fb710355196803d",
+    "diagnostics/case31_exclude1183.json": "9598415b81c14279e23218e07c1b9229dec1ab893a87dab6e9efe35851bd04f6",
+    "diagnostics/case31_exclude1296.json": "428e483c39541837f1699ceb8f1a3258d7d235e4967a0dda9c4c187f09294f5a",
+    "diagnostics/case31_exclude1361.json": "677f48ac7dd85de4db807c75e319b39fdcbfd66ff63f8a64a0925d11e4667774",
+    "diagnostics/case31_exclude1402.json": "209e2bb0a1fccc606f49180abc0eb662fcd711f3a4a9955ccc820ca203902e70",
+    "diagnostics/case31_exclude1513.json": "7c05aec4d3324d90a093e6e1d33ddad378dd9e1501a6eeba2af6753568851aed",
+    "diagnostics/case31_first.json": "f2b64104e99c6def6d3d44ba4311e30fd259cb2cabcf676f17c9d06fa9b90e01",
+    "diagnostics/case31_second.json": "c66c2d8279e4d65442b2408c1d2ebae66eb614f09d615f7357e089067f36e5b8"
+  },
+  "total_seconds": 31.519427799998084,
+  "scope": "First32 preregistered native failures; exact leading (order,rational factor) T-join objectives and excluded-first-edge uniqueness. Each successful certificate is fixed d7 ideal-real sufficiently low p only; no uniform/native p interval or all-distance family."
+}

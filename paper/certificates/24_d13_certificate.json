@@ -1,0 +1,268 @@
+{
+  "distance": 13,
+  "physical_fault_count": 4,
+  "literal_injection_samples": 4,
+  "first_unique_by_full_terminal_induced_graph": true,
+  "complete_native_stars_equal_formula": true,
+  "second_correct_order": 4,
+  "second_wrong_order": 1,
+  "quotient_logical_distance": 5,
+  "dual_height_span": 5,
+  "all_full_Z_edges_satisfy_dual": true,
+  "zero_Z_rank": 20,
+  "components": [
+    {
+      "j": 0,
+      "rank": 5,
+      "terminals": [
+        [
+          8,
+          4,
+          13
+        ],
+        [
+          8,
+          8,
+          12
+        ]
+      ],
+      "contains_boundary": false
+    },
+    {
+      "j": 1,
+      "rank": 5,
+      "terminals": [
+        [
+          6,
+          10,
+          13
+        ],
+        [
+          6,
+          14,
+          12
+        ]
+      ],
+      "contains_boundary": false
+    },
+    {
+      "j": 2,
+      "rank": 5,
+      "terminals": [
+        [
+          4,
+          16,
+          13
+        ],
+        [
+          4,
+          20,
+          12
+        ]
+      ],
+      "contains_boundary": false
+    },
+    {
+      "j": 3,
+      "rank": 5,
+      "terminals": [
+        [
+          2,
+          22,
+          13
+        ]
+      ],
+      "contains_boundary": true
+    }
+  ],
+  "correct_path": [
+    {
+      "detectors": [
+        [
+          2,
+          22,
+          13
+        ],
+        [
+          4,
+          20,
+          12
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          4,
+          16,
+          13
+        ],
+        [
+          6,
+          14,
+          12
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          6,
+          10,
+          13
+        ],
+        [
+          8,
+          8,
+          12
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          8,
+          4,
+          13
+        ],
+        [
+          10,
+          2,
+          12
+        ]
+      ],
+      "logical": 0
+    }
+  ],
+  "wrong_path": [
+    {
+      "detectors": [
+        [
+          2,
+          22,
+          13
+        ],
+        [
+          4,
+          24,
+          12
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          4,
+          16,
+          13
+        ],
+        [
+          6,
+          18,
+          12
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          4,
+          20,
+          12
+        ],
+        [
+          6,
+          18,
+          12
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          4,
+          24,
+          12
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          6,
+          10,
+          13
+        ],
+        [
+          8,
+          12,
+          12
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          6,
+          14,
+          12
+        ],
+        [
+          8,
+          12,
+          12
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          8,
+          4,
+          13
+        ],
+        [
+          10,
+          6,
+          12
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          8,
+          8,
+          12
+        ],
+        [
+          10,
+          6,
+          12
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          10,
+          2,
+          12
+        ]
+      ],
+      "logical": 1
+    }
+  ],
+  "status": "PASS"
+}

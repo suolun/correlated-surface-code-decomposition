@@ -1,0 +1,804 @@
+{
+  "status": "PASS",
+  "elapsed_seconds": 233.01375990000088,
+  "duration_scaling": {
+    "family_events_M": 90,
+    "alpha_each": 0.0005555555555555556,
+    "points": [
+      {
+        "distance": 5,
+        "rounds": 5,
+        "R_over_d": 1.0,
+        "p": 0.001,
+        "shots": 5000000,
+        "risks": {
+          "O-O": {
+            "failures": 618,
+            "point": 0.0001236,
+            "per_round": 2.472e-05,
+            "lower": 0.00010715960151571312,
+            "upper": 0.00014170937597346233
+          },
+          "O-C": {
+            "failures": 541,
+            "point": 0.0001082,
+            "per_round": 2.164e-05,
+            "lower": 9.286405993620701e-05,
+            "upper": 0.00012520586616320196
+          },
+          "O-C_opp": {
+            "failures": 546,
+            "point": 0.0001092,
+            "per_round": 2.184e-05,
+            "lower": 9.37900460206128e-05,
+            "upper": 0.00012627981290354952
+          },
+          "C-O": {
+            "failures": 624,
+            "point": 0.0001248,
+            "per_round": 2.4959999999999998e-05,
+            "lower": 0.00010827651027984872,
+            "upper": 0.00014299240020773613
+          },
+          "C-C": {
+            "failures": 406,
+            "point": 8.12e-05,
+            "per_round": 1.624e-05,
+            "lower": 6.801048392007787e-05,
+            "upper": 9.606166754342843e-05
+          }
+        },
+        "differences": [
+          {
+            "A": "C-C",
+            "B": "O-C",
+            "a_only": 63,
+            "b_only": 198,
+            "point": -2.7e-05,
+            "per_round_point": -5.4e-06,
+            "per_round_lower": -8.488171774625239e-06,
+            "per_round_upper": -2.308586162020043e-06,
+            "relative_reduction_vs_B": 0.2495378927911276,
+            "lower": -4.244085887312619e-05,
+            "upper": -1.1542930810100217e-05,
+            "decision": "A_better"
+          },
+          {
+            "A": "O-C_opp",
+            "B": "O-C",
+            "a_only": 22,
+            "b_only": 17,
+            "point": 1e-06,
+            "per_round_point": 2e-07,
+            "per_round_lower": -1.082159916736038e-06,
+            "per_round_upper": 1.480887989452433e-06,
+            "relative_reduction_vs_B": -0.009242144177449143,
+            "lower": -5.41079958368019e-06,
+            "upper": 7.404439947262164e-06,
+            "decision": "unresolved"
+          },
+          {
+            "A": "C-C",
+            "B": "O-C_opp",
+            "a_only": 51,
+            "b_only": 191,
+            "point": -2.8e-05,
+            "per_round_point": -5.6e-06,
+            "per_round_lower": -8.544091055420595e-06,
+            "per_round_upper": -2.651976461738136e-06,
+            "relative_reduction_vs_B": 0.25641025641025644,
+            "lower": -4.2720455277102975e-05,
+            "upper": -1.325988230869068e-05,
+            "decision": "A_better"
+          },
+          {
+            "A": "O-C",
+            "B": "O-O",
+            "a_only": 257,
+            "b_only": 334,
+            "point": -1.54e-05,
+            "per_round_point": -3.08e-06,
+            "per_round_lower": -7.863549459901913e-06,
+            "per_round_upper": 1.7040429183982109e-06,
+            "relative_reduction_vs_B": 0.1245954692556634,
+            "lower": -3.931774729950957e-05,
+            "upper": 8.520214591991054e-06,
+            "decision": "unresolved"
+          },
+          {
+            "A": "C-C",
+            "B": "C-O",
+            "a_only": 147,
+            "b_only": 365,
+            "point": -4.36e-05,
+            "per_round_point": -8.720000000000001e-06,
+            "per_round_lower": -1.307881072705547e-05,
+            "per_round_upper": -4.359288059794439e-06,
+            "relative_reduction_vs_B": 0.3493589743589744,
+            "lower": -6.539405363527735e-05,
+            "upper": -2.1796440298972194e-05,
+            "decision": "A_better"
+          }
+        ]
+      },
+      {
+        "distance": 5,
+        "rounds": 10,
+        "R_over_d": 2.0,
+        "p": 0.001,
+        "shots": 5000000,
+        "risks": {
+          "O-O": {
+            "failures": 1395,
+            "point": 0.000279,
+            "per_round": 2.79e-05,
+            "lower": 0.00025393902909197775,
+            "upper": 0.0003057250139454372
+          },
+          "O-C": {
+            "failures": 915,
+            "point": 0.000183,
+            "per_round": 1.83e-05,
+            "lower": 0.0001628398173407763,
+            "upper": 0.00020482662033724264
+          },
+          "O-C_opp": {
+            "failures": 907,
+            "point": 0.0001814,
+            "per_round": 1.814e-05,
+            "lower": 0.0001613312875533554,
+            "upper": 0.00020313520324914824
+          },
+          "C-O": {
+            "failures": 1370,
+            "point": 0.000274,
+            "per_round": 2.74e-05,
+            "lower": 0.0002491710494431635,
+            "upper": 0.0003004930908877173
+          },
+          "C-C": {
+            "failures": 698,
+            "point": 0.0001396,
+            "per_round": 1.396e-05,
+            "lower": 0.0001220828189753147,
+            "upper": 0.00015878533191160805
+          }
+        },
+        "differences": [
+          {
+            "A": "C-C",
+            "B": "O-C",
+            "a_only": 110,
+            "b_only": 327,
+            "point": -4.34e-05,
+            "per_round_point": -4.34e-06,
+            "per_round_lower": -6.336156534717842e-06,
+            "per_round_upper": -2.3426022913974823e-06,
+            "relative_reduction_vs_B": 0.23715846994535517,
+            "lower": -6.336156534717842e-05,
+            "upper": -2.342602291397482e-05,
+            "decision": "A_better"
+          },
+          {
+            "A": "O-C_opp",
+            "B": "O-C",
+            "a_only": 20,
+            "b_only": 28,
+            "point": -1.6e-06,
+            "per_round_point": -1.6e-07,
+            "per_round_lower": -8.648049170178173e-07,
+            "per_round_upper": 5.456021014282362e-07,
+            "relative_reduction_vs_B": 0.008743169398907168,
+            "lower": -8.648049170178174e-06,
+            "upper": 5.456021014282361e-06,
+            "decision": "unresolved"
+          },
+          {
+            "A": "C-C",
+            "B": "O-C_opp",
+            "a_only": 101,
+            "b_only": 310,
+            "point": -4.18e-05,
+            "per_round_point": -4.18e-06,
+            "per_round_lower": -6.1131269757143225e-06,
+            "per_round_upper": -2.24555744565826e-06,
+            "relative_reduction_vs_B": 0.23042998897464162,
+            "lower": -6.113126975714323e-05,
+            "upper": -2.24555744565826e-05,
+            "decision": "A_better"
+          },
+          {
+            "A": "O-C",
+            "B": "O-O",
+            "a_only": 427,
+            "b_only": 907,
+            "point": -9.6e-05,
+            "per_round_point": -9.6e-06,
+            "per_round_lower": -1.3127983025162405e-05,
+            "per_round_upper": -6.071491901768885e-06,
+            "relative_reduction_vs_B": 0.34408602150537637,
+            "lower": -0.00013127983025162406,
+            "upper": -6.0714919017688856e-05,
+            "decision": "A_better"
+          },
+          {
+            "A": "C-C",
+            "B": "C-O",
+            "a_only": 264,
+            "b_only": 936,
+            "point": -0.0001344,
+            "per_round_point": -1.3439999999999998e-05,
+            "per_round_lower": -1.669619012288764e-05,
+            "per_round_upper": -1.0182837699025872e-05,
+            "relative_reduction_vs_B": 0.49051094890510943,
+            "lower": -0.0001669619012288764,
+            "upper": -0.00010182837699025873,
+            "decision": "A_better"
+          }
+        ]
+      },
+      {
+        "distance": 5,
+        "rounds": 20,
+        "R_over_d": 4.0,
+        "p": 0.001,
+        "shots": 5000000,
+        "risks": {
+          "O-O": {
+            "failures": 2721,
+            "point": 0.0005442,
+            "per_round": 2.721e-05,
+            "lower": 0.0005089170356850335,
+            "upper": 0.0005811435892651459
+          },
+          "O-C": {
+            "failures": 1666,
+            "point": 0.0003332,
+            "per_round": 1.666e-05,
+            "lower": 0.00030574637584932375,
+            "upper": 0.00036231673119726106
+          },
+          "O-C_opp": {
+            "failures": 1649,
+            "point": 0.0003298,
+            "per_round": 1.649e-05,
+            "lower": 0.0003024904583561537,
+            "upper": 0.0003587727019219688
+          },
+          "C-O": {
+            "failures": 2676,
+            "point": 0.0005352,
+            "per_round": 2.676e-05,
+            "lower": 0.0005002158674071039,
+            "upper": 0.000571844841281159
+          },
+          "C-C": {
+            "failures": 1341,
+            "point": 0.0002682,
+            "per_round": 1.341e-05,
+            "lower": 0.0002436428629743383,
+            "upper": 0.0002944213929907297
+          }
+        },
+        "differences": [
+          {
+            "A": "C-C",
+            "B": "O-C",
+            "a_only": 225,
+            "b_only": 550,
+            "point": -6.5e-05,
+            "per_round_point": -3.25e-06,
+            "per_round_lower": -4.58873796241535e-06,
+            "per_round_upper": -1.9108698914050545e-06,
+            "relative_reduction_vs_B": 0.19507803121248501,
+            "lower": -9.1774759248307e-05,
+            "upper": -3.821739782810109e-05,
+            "decision": "A_better"
+          },
+          {
+            "A": "O-C_opp",
+            "B": "O-C",
+            "a_only": 41,
+            "b_only": 58,
+            "point": -3.4e-06,
+            "per_round_point": -1.7000000000000001e-07,
+            "per_round_lower": -6.676641545959561e-07,
+            "per_round_upper": 3.2799760200077806e-07,
+            "relative_reduction_vs_B": 0.010204081632653145,
+            "lower": -1.3353283091919123e-05,
+            "upper": 6.559952040015561e-06,
+            "decision": "unresolved"
+          },
+          {
+            "A": "C-C",
+            "B": "O-C_opp",
+            "a_only": 200,
+            "b_only": 508,
+            "point": -6.16e-05,
+            "per_round_point": -3.08e-06,
+            "per_round_lower": -4.35765926678519e-06,
+            "per_round_upper": -1.8019144043441158e-06,
+            "relative_reduction_vs_B": 0.18677986658580953,
+            "lower": -8.71531853357038e-05,
+            "upper": -3.6038288086882315e-05,
+            "decision": "A_better"
+          },
+          {
+            "A": "O-C",
+            "B": "O-O",
+            "a_only": 741,
+            "b_only": 1796,
+            "point": -0.000211,
+            "per_round_point": -1.055e-05,
+            "per_round_lower": -1.2963257246617089e-05,
+            "per_round_upper": -8.136490819984095e-06,
+            "relative_reduction_vs_B": 0.3877251010657846,
+            "lower": -0.0002592651449323418,
+            "upper": -0.0001627298163996819,
+            "decision": "A_better"
+          },
+          {
+            "A": "C-C",
+            "B": "C-O",
+            "a_only": 507,
+            "b_only": 1842,
+            "point": -0.000267,
+            "per_round_point": -1.335e-05,
+            "per_round_lower": -1.5619499988229053e-05,
+            "per_round_upper": -1.1080109172528227e-05,
+            "relative_reduction_vs_B": 0.49887892376681614,
+            "lower": -0.00031238999976458107,
+            "upper": -0.00022160218345056452,
+            "decision": "A_better"
+          }
+        ]
+      },
+      {
+        "distance": 5,
+        "rounds": 5,
+        "R_over_d": 1.0,
+        "p": 0.0003,
+        "shots": 8000000,
+        "risks": {
+          "O-O": {
+            "failures": 23,
+            "point": 2.875e-06,
+            "per_round": 5.75e-07,
+            "lower": 1.2442889113532833e-06,
+            "upper": 5.57834165827578e-06
+          },
+          "O-C": {
+            "failures": 37,
+            "point": 4.625e-06,
+            "per_round": 9.249999999999999e-07,
+            "lower": 2.4429771432462866e-06,
+            "upper": 7.872971469308704e-06
+          },
+          "O-C_opp": {
+            "failures": 41,
+            "point": 5.125e-06,
+            "per_round": 1.025e-06,
+            "lower": 2.8054391948155444e-06,
+            "upper": 8.5091821641608e-06
+          },
+          "C-O": {
+            "failures": 24,
+            "point": 3e-06,
+            "per_round": 6e-07,
+            "lower": 1.3251977811053268e-06,
+            "upper": 5.74680118274734e-06
+          },
+          "C-C": {
+            "failures": 21,
+            "point": 2.625e-06,
+            "per_round": 5.25e-07,
+            "lower": 1.0853714728972466e-06,
+            "upper": 5.238628591804696e-06
+          }
+        },
+        "differences": [
+          {
+            "A": "C-C",
+            "B": "O-C",
+            "a_only": 5,
+            "b_only": 21,
+            "point": -2e-06,
+            "per_round_point": -4e-07,
+            "per_round_lower": -1.0338443423338088e-06,
+            "per_round_upper": 2.381137606254203e-07,
+            "relative_reduction_vs_B": 0.43243243243243246,
+            "lower": -5.169221711669044e-06,
+            "upper": 1.1905688031271014e-06,
+            "decision": "unresolved"
+          },
+          {
+            "A": "O-C_opp",
+            "B": "O-C",
+            "a_only": 5,
+            "b_only": 1,
+            "point": 5e-07,
+            "per_round_point": 1e-07,
+            "per_round_lower": -2.522042463242666e-07,
+            "per_round_upper": 4.5518110979574047e-07,
+            "relative_reduction_vs_B": -0.10810810810810818,
+            "lower": -1.261021231621333e-06,
+            "upper": 2.2759055489787024e-06,
+            "decision": "unresolved"
+          },
+          {
+            "A": "C-C",
+            "B": "O-C_opp",
+            "a_only": 2,
+            "b_only": 22,
+            "point": -2.5e-06,
+            "per_round_point": -5.000000000000001e-07,
+            "per_round_lower": -1.0812002215846587e-06,
+            "per_round_upper": 8.567695090311604e-08,
+            "relative_reduction_vs_B": 0.48780487804878053,
+            "lower": -5.406001107923294e-06,
+            "upper": 4.2838475451558024e-07,
+            "decision": "unresolved"
+          },
+          {
+            "A": "O-C",
+            "B": "O-O",
+            "a_only": 25,
+            "b_only": 11,
+            "point": 1.75e-06,
+            "per_round_point": 3.5e-07,
+            "per_round_lower": -4.109049673922735e-07,
+            "per_round_upper": 1.1083396417213436e-06,
+            "relative_reduction_vs_B": -0.608695652173913,
+            "lower": -2.0545248369613674e-06,
+            "upper": 5.541698208606718e-06,
+            "decision": "unresolved"
+          },
+          {
+            "A": "C-C",
+            "B": "C-O",
+            "a_only": 9,
+            "b_only": 12,
+            "point": -3.75e-07,
+            "per_round_point": -7.5e-08,
+            "per_round_lower": -6.783579450177696e-07,
+            "per_round_upper": 5.292706073182259e-07,
+            "relative_reduction_vs_B": 0.12500000000000008,
+            "lower": -3.3917897250888484e-06,
+            "upper": 2.6463530365911296e-06,
+            "decision": "unresolved"
+          }
+        ]
+      },
+      {
+        "distance": 5,
+        "rounds": 10,
+        "R_over_d": 2.0,
+        "p": 0.0003,
+        "shots": 8000000,
+        "risks": {
+          "O-O": {
+            "failures": 59,
+            "point": 7.375e-06,
+            "per_round": 7.374999999999999e-07,
+            "lower": 4.506079033856299e-06,
+            "upper": 1.1304184359598572e-05
+          },
+          "O-C": {
+            "failures": 62,
+            "point": 7.75e-06,
+            "per_round": 7.75e-07,
+            "lower": 4.798106886489786e-06,
+            "upper": 1.1761604591414377e-05
+          },
+          "O-C_opp": {
+            "failures": 61,
+            "point": 7.625e-06,
+            "per_round": 7.625e-07,
+            "lower": 4.700538222773402e-06,
+            "upper": 1.1609353104869397e-05
+          },
+          "C-O": {
+            "failures": 62,
+            "point": 7.75e-06,
+            "per_round": 7.75e-07,
+            "lower": 4.798106886489786e-06,
+            "upper": 1.1761604591414377e-05
+          },
+          "C-C": {
+            "failures": 35,
+            "point": 4.375e-06,
+            "per_round": 4.3749999999999994e-07,
+            "lower": 2.264501031989397e-06,
+            "upper": 7.552183842275165e-06
+          }
+        },
+        "differences": [
+          {
+            "A": "C-C",
+            "B": "O-C",
+            "a_only": 6,
+            "b_only": 33,
+            "point": -3.375e-06,
+            "per_round_point": -3.375e-07,
+            "per_round_lower": -7.121362093649791e-07,
+            "per_round_upper": 3.971033942411835e-08,
+            "relative_reduction_vs_B": 0.435483870967742,
+            "lower": -7.121362093649791e-06,
+            "upper": 3.9710339424118353e-07,
+            "decision": "unresolved"
+          },
+          {
+            "A": "O-C_opp",
+            "B": "O-C",
+            "a_only": 3,
+            "b_only": 4,
+            "point": -1.25e-07,
+            "per_round_point": -1.25e-08,
+            "per_round_lower": -2.0440528064298138e-07,
+            "per_round_upper": 1.795009439797681e-07,
+            "relative_reduction_vs_B": 0.016129032258064578,
+            "lower": -2.044052806429814e-06,
+            "upper": 1.795009439797681e-06,
+            "decision": "unresolved"
+          },
+          {
+            "A": "C-C",
+            "B": "O-C_opp",
+            "a_only": 5,
+            "b_only": 31,
+            "point": -3.25e-06,
+            "per_round_point": -3.2499999999999996e-07,
+            "per_round_lower": -6.835059700766378e-07,
+            "per_round_upper": 3.620714022644591e-08,
+            "relative_reduction_vs_B": 0.42622950819672134,
+            "lower": -6.835059700766378e-06,
+            "upper": 3.6207140226445905e-07,
+            "decision": "unresolved"
+          },
+          {
+            "A": "O-C",
+            "B": "O-O",
+            "a_only": 37,
+            "b_only": 34,
+            "point": 3.75e-07,
+            "per_round_point": 3.75e-08,
+            "per_round_lower": -4.948077872426081e-07,
+            "per_round_upper": 5.696952643586835e-07,
+            "relative_reduction_vs_B": -0.05084745762711873,
+            "lower": -4.948077872426082e-06,
+            "upper": 5.6969526435868355e-06,
+            "decision": "unresolved"
+          },
+          {
+            "A": "C-C",
+            "B": "C-O",
+            "a_only": 16,
+            "b_only": 43,
+            "point": -3.375e-06,
+            "per_round_point": -3.375e-07,
+            "per_round_lower": -8.116325420940262e-07,
+            "per_round_upper": 1.3805329149690933e-07,
+            "relative_reduction_vs_B": 0.435483870967742,
+            "lower": -8.116325420940262e-06,
+            "upper": 1.3805329149690933e-06,
+            "decision": "unresolved"
+          }
+        ]
+      },
+      {
+        "distance": 5,
+        "rounds": 20,
+        "R_over_d": 4.0,
+        "p": 0.0003,
+        "shots": 8000000,
+        "risks": {
+          "O-O": {
+            "failures": 136,
+            "point": 1.7e-05,
+            "per_round": 8.5e-07,
+            "lower": 1.2416610800142418e-05,
+            "upper": 2.2635626509982954e-05
+          },
+          "O-C": {
+            "failures": 111,
+            "point": 1.3875e-05,
+            "per_round": 6.9375e-07,
+            "lower": 9.776963600474362e-06,
+            "upper": 1.9026988321135815e-05
+          },
+          "O-C_opp": {
+            "failures": 118,
+            "point": 1.475e-05,
+            "per_round": 7.374999999999999e-07,
+            "lower": 1.0511005543452385e-05,
+            "upper": 2.0042415045041388e-05
+          },
+          "C-O": {
+            "failures": 133,
+            "point": 1.6625e-05,
+            "per_round": 8.312500000000001e-07,
+            "lower": 1.2097357168865225e-05,
+            "upper": 2.2205061489109338e-05
+          },
+          "C-C": {
+            "failures": 80,
+            "point": 1e-05,
+            "per_round": 5.000000000000001e-07,
+            "lower": 6.5874361508670906e-06,
+            "upper": 1.4469594065396147e-05
+          }
+        },
+        "differences": [
+          {
+            "A": "C-C",
+            "B": "O-C",
+            "a_only": 27,
+            "b_only": 58,
+            "point": -3.875e-06,
+            "per_round_point": -1.9375e-07,
+            "per_round_lower": -4.789099852965933e-07,
+            "per_round_upper": 9.190135648758122e-08,
+            "relative_reduction_vs_B": 0.2792792792792792,
+            "lower": -9.578199705931866e-06,
+            "upper": 1.8380271297516245e-06,
+            "decision": "unresolved"
+          },
+          {
+            "A": "O-C_opp",
+            "B": "O-C",
+            "a_only": 13,
+            "b_only": 6,
+            "point": 8.75e-07,
+            "per_round_point": 4.375e-08,
+            "per_round_lower": -9.921932946443352e-08,
+            "per_round_upper": 1.861356213241014e-07,
+            "relative_reduction_vs_B": -0.063063063063063,
+            "lower": -1.9843865892886705e-06,
+            "upper": 3.722712426482028e-06,
+            "decision": "unresolved"
+          },
+          {
+            "A": "C-C",
+            "B": "O-C_opp",
+            "a_only": 17,
+            "b_only": 55,
+            "point": -4.75e-06,
+            "per_round_point": -2.375e-07,
+            "per_round_lower": -4.954916228142076e-07,
+            "per_round_upper": 2.1302062694695317e-08,
+            "relative_reduction_vs_B": 0.32203389830508466,
+            "lower": -9.909832456284152e-06,
+            "upper": 4.2604125389390634e-07,
+            "decision": "unresolved"
+          },
+          {
+            "A": "O-C",
+            "B": "O-O",
+            "a_only": 71,
+            "b_only": 96,
+            "point": -3.125e-06,
+            "per_round_point": -1.5625e-07,
+            "per_round_lower": -5.57499877743775e-07,
+            "per_round_upper": 2.451491958518616e-07,
+            "relative_reduction_vs_B": 0.1838235294117647,
+            "lower": -1.11499975548755e-05,
+            "upper": 4.9029839170372325e-06,
+            "decision": "unresolved"
+          },
+          {
+            "A": "C-C",
+            "B": "C-O",
+            "a_only": 43,
+            "b_only": 96,
+            "point": -6.625e-06,
+            "per_round_point": -3.3125e-07,
+            "per_round_lower": -6.923165582195379e-07,
+            "per_round_upper": 3.025420385302378e-08,
+            "relative_reduction_vs_B": 0.39849624060150374,
+            "lower": -1.3846331164390758e-05,
+            "upper": 6.050840770604757e-07,
+            "decision": "unresolved"
+          }
+        ]
+      }
+    ],
+    "linear_decomposition": {
+      "0.001": {
+        "rounds": [
+          5.0,
+          10.0,
+          20.0
+        ],
+        "cc_minus_oc": [
+          -2.7e-05,
+          -4.34e-05,
+          -6.5e-05
+        ],
+        "cc_minus_oc_per_round": [
+          -5.4e-06,
+          -4.34e-06,
+          -3.25e-06
+        ],
+        "ols_terminal_intercept": -1.6199999999999994e-05,
+        "ols_per_round_slope": -2.479999999999999e-06,
+        "terminal_share_at_R5": 0.5999999999999998,
+        "terminal_share_at_R20": 0.24923076923076917
+      },
+      "0.0003": {
+        "rounds": [
+          5.0,
+          10.0,
+          20.0
+        ],
+        "cc_minus_oc": [
+          -2e-06,
+          -3.375e-06,
+          -3.875e-06
+        ],
+        "cc_minus_oc_per_round": [
+          -4e-07,
+          -3.375e-07,
+          -1.9375e-07
+        ],
+        "ols_terminal_intercept": -1.7500000000000002e-06,
+        "ols_per_round_slope": -1.1428571428571426e-07,
+        "terminal_share_at_R5": 0.8750000000000001,
+        "terminal_share_at_R20": 0.4516129032258065
+      }
+    }
+  },
+  "sliding_window": {
+    "d": 5,
+    "R": 11,
+    "W": 5,
+    "C": 2,
+    "p": 0.001,
+    "intermediate_window_dem_audit": {
+      "window_t_range": [
+        2,
+        7
+      ],
+      "orig_total_events": 2019,
+      "orig_multipart_events": 1517,
+      "canon_total_events": 1811,
+      "canon_multipart_events": 1309,
+      "differing_events_total": 304,
+      "differing_events_in_spatial_bulk": 0,
+      "differing_events_on_spatial_boundary": 304
+    },
+    "streaming_simulation": {
+      "shots": 1000000,
+      "family_M": 12,
+      "batch_failures": {
+        "OO": 306,
+        "OC": 214,
+        "CO": 300,
+        "CC": 157
+      },
+      "sliding_window_failures": {
+        "OO": 321,
+        "OC": 231,
+        "CO": 314,
+        "CC": 173
+      },
+      "batch_cc_minus_oc": {
+        "cc_only": 23,
+        "oc_only": 80,
+        "point": -5.7e-05,
+        "relative_reduction": 0.26635514018691586,
+        "lower": -9.756901547902563e-05,
+        "upper": -1.6313279903788154e-05,
+        "decision": "A_better"
+      },
+      "sliding_window_cc_minus_oc": {
+        "cc_only": 31,
+        "oc_only": 89,
+        "point": -5.8e-05,
+        "relative_reduction": 0.2510822510822511,
+        "lower": -0.00010216844196731359,
+        "upper": -1.3739819158607379e-05,
+        "decision": "A_better"
+      }
+    }
+  }
+}

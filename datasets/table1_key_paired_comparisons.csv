@@ -1,0 +1,15 @@
+setting,comparison,p,P_B,P_A,Delta_AB,relative_reduction_percent,ci_95_low,ci_95_high,decision,note
+"Uniform d=5, R=5 (strat.)","C-C - O-C",1e-3,1.09e-4,8.20e-5,-2.70e-5,24.8,-5.20e-5,-1.94e-6,A_better,
+"Uniform d=5, R=5 (strat.)","C-C - O-C",1e-5,3.61e-9,1.37e-9,-2.24e-9,61.9,-2.29e-9,-2.19e-9,A_better,
+"Uniform d=5, R=5 (strat.)","O-C_opp - O-C",1e-4,3.73e-7,4.49e-7,7.60e-8,-20.4,5.26e-8,9.95e-8,B_better,
+"Uniform d=5, R=5 (X mem., strat.)","C-C - O-C",1e-4,3.74e-7,1.90e-7,-1.84e-7,49.3,-2.28e-7,-1.41e-7,A_better,
+"Uniform d=7, R=7 (direct 3M)","C-C - O-C",3e-3,7.43e-4,6.34e-4,-1.08e-4,14.6,-1.53e-4,-6.36e-5,A_better,
+"Uniform d=7, R=7 (direct 15M)","C-C - O-C",1e-3,9.00e-6,6.20e-6,-2.80e-6,31.1,-5.62e-6,2.37e-8,Unresolved,
+"Uniform d=7, R=7 (strat.)","C-C - O-C",3e-5,1.72e-10,3.22e-11,-1.39e-10,81.2,-2.56e-10,-2.36e-11,A_better,
+"Uniform d=9, R=9 (direct 300M)","C-C - O-C",1e-3,6.40e-7,4.47e-7,-1.93e-7,30.2,-3.23e-7,-6.29e-8,A_better,"Certified under per-study (M=10) and two-stage sequential spending (alpha_2=0.025/10); crosses zero under unpooled global union bound 0.05/6425"
+"Duration d=5, R=20 (direct 5M)","C-C - O-C",1e-3,3.33e-4,2.68e-4,-6.50e-5,19.5,-1.03e-4,-2.72e-5,A_better,
+"Window d=5, R=11 (W=5, C=2)","C-C - O-C",1e-3,2.31e-4,1.73e-4,-5.80e-5,25.1,-1.02e-4,-1.37e-5,A_better,
+"Benchmark XZZX SI1000 d=5 (100M)","C-C - O-C",1e-3,7.52e-4,7.04e-4,-4.76e-5,6.3,-5.30e-5,-4.22e-5,A_better,
+"CSS SI1000 d=7, R=7 (direct 2M)","C-C - O-C",3e-3,4.78e-3,4.53e-3,-2.53e-4,5.3,-3.88e-4,-1.17e-4,A_better,
+"CSS SI1000 d=7, R=7 (direct 6M)","C-C - O-C",1e-3,4.65e-5,4.40e-5,-2.50e-6,5.4,-1.13e-5,6.31e-6,Unresolved,
+"Inhomogeneous d=5 (sigma_ln=0.5, 7.5M)","C-C - O-C",1e-3,9.17e-5,7.15e-5,-2.03e-5,22.1,-3.42e-5,-6.35e-6,A_better,

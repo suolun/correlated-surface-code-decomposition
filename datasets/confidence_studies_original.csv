@@ -1,0 +1,12 @@
+study,input_design,sample_count,study_total_sample_count,M,alpha_each,supports,source,sample_scope
+Archived d5,Exact low layers; conditional high-stratum inputs,2000000,2000000,49,0.0010204081632653062,Archived risk and BM comparison,runs/default_bm_risk_20260910/results.json,Reused inputs; no new risk samples
+Archived d7,Direct physical circuit sampling,2097152,2097152,16,0.003125,Archived working-rate comparison,runs/paper_claim_20260910/results.json,One direct batch
+Stratified d5,Exact low layers; six-rate conditional inputs,2000000,4000000,2106,2.3741690408357077e-05,d5 curves and BM comparison,runs/revision_execution_20261024/curves/curves.json,2M d5 inputs; original registration also covers 2M old d7 inputs and BM
+Stratified d7,Exact low layers; concentrated conditional inputs,24200000,24200000,780,6.41025641025641e-05,d7 curves and low-rate comparison,runs/followup_20261103/g1/curves.json,Independent follow-up inputs
+Crossed d5 regularization study,Same d5 inputs; representation crossed with regularization,2000000,2000000,936,5.341880341880342e-05,Regularization and representation,runs/revision_a1_a4_20261103/e6/curves.json,"Reanalysis, not new sampling"
+X-memory d5,Exact low layers; new conditional inputs,2000000,2000000,780,6.41025641025641e-05,Memory-basis control,runs/revision_a1_a4_20261103/xmemory/curves.json,Independent X-memory inputs
+Initial d9,Direct samples at two rates,200000000,200000000,20,0.0025,Initial d9 comparison,runs/revision_optional_20261025/e3/production/results.json,"100M per rate, 200M total"
+Additional d9,New direct samples at p=0.001,300000000,300000000,10,0.005,d9 representation comparison,runs/followup_20261103/g3/production/results.json,300M new inputs
+Crossed d7 regularization study,Same concentrated inputs; two new regularized pipelines,24200000,24200000,780,6.41025641025641e-05,Two new risks and four paired comparisons,runs/revision_w6_20261104/w6/curves.json,Known inputs from the concentrated d7 study and alpha1 outcomes reused; no new sampling
+Transferred empirical schedule,Frozen d5 inputs; two new correlated pipelines,2000000,2000000,936,5.341880341880342e-05,Two new risks and five paired comparisons,runs/revision_referee_20261107/m5/curves.json,Known inputs and four old outcomes reused; no new sampling
+SI1000 working point,New d5 direct circuit inputs at one rate,100000000,100000000,12,0.004166666666666667,Four risks and four paired comparisons,runs/revision_referee_20261107/m6/production/results.json,All four pipelines share each new physical circuit input

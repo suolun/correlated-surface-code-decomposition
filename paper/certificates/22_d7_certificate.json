@@ -1,0 +1,144 @@
+{
+  "distance": 7,
+  "physical_fault_count": 2,
+  "literal_injection_samples": 4,
+  "first_unique_by_full_terminal_induced_graph": true,
+  "complete_native_stars_equal_formula": true,
+  "second_correct_order": 2,
+  "second_wrong_order": 1,
+  "quotient_logical_distance": 3,
+  "dual_height_span": 3,
+  "all_full_Z_edges_satisfy_dual": true,
+  "zero_Z_rank": 10,
+  "components": [
+    {
+      "j": 0,
+      "rank": 5,
+      "terminals": [
+        [
+          4,
+          4,
+          7
+        ],
+        [
+          4,
+          8,
+          6
+        ]
+      ],
+      "contains_boundary": false
+    },
+    {
+      "j": 1,
+      "rank": 5,
+      "terminals": [
+        [
+          2,
+          10,
+          7
+        ]
+      ],
+      "contains_boundary": true
+    }
+  ],
+  "correct_path": [
+    {
+      "detectors": [
+        [
+          2,
+          10,
+          7
+        ],
+        [
+          4,
+          8,
+          6
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          4,
+          4,
+          7
+        ],
+        [
+          6,
+          2,
+          6
+        ]
+      ],
+      "logical": 0
+    }
+  ],
+  "wrong_path": [
+    {
+      "detectors": [
+        [
+          2,
+          10,
+          7
+        ],
+        [
+          4,
+          12,
+          6
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          4,
+          4,
+          7
+        ],
+        [
+          6,
+          6,
+          6
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          4,
+          8,
+          6
+        ],
+        [
+          6,
+          6,
+          6
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          4,
+          12,
+          6
+        ]
+      ],
+      "logical": 0
+    },
+    {
+      "detectors": [
+        [
+          6,
+          2,
+          6
+        ]
+      ],
+      "logical": 1
+    }
+  ],
+  "status": "PASS"
+}
